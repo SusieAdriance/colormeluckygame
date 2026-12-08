@@ -1,5 +1,5 @@
 /**
- * Generated from the approved Color Me Lucky Question Bank v3.
+ * Generated from the approved Color Me Lucky Question Bank v4.
  * Inventory: 3 demo, 65 primary, 30 reserve (six per player), and 5 tiebreakers.
  * Do not edit by hand; run scripts/build-game-data.mjs after source-content changes.
  */
@@ -23,86 +23,86 @@ export type GameQuestion = {
   colorTrap: boolean;
 };
 
-export const QUESTION_BANK_VERSION = "v3";
+export const QUESTION_BANK_VERSION = "v4";
 export const QUESTION_BANK_COUNTS = { demo: 3, primary: 65, reserve: 30, tiebreaker: 5, total: 103 } as const;
 
 export const DEMO_QUESTIONS: GameQuestion[] = [
   {
     "id": "D1",
-    "category": "DISNEY CHARACTERS",
-    "prompt": "What is the name of Mickey Mouse's dog?",
+    "category": "CHRISTMAS MOVIES & CARTOONS",
+    "prompt": "Which reindeer was recruited to lead Santa's sleigh on a foggy Christmas Eve?",
     "options": [
       {
         "color": "red",
-        "label": "Goofy"
+        "label": "Dasher"
       },
       {
         "color": "blue",
-        "label": "Pluto"
+        "label": "Rudolph"
       },
       {
         "color": "green",
-        "label": "Donald"
+        "label": "Comet"
       },
       {
         "color": "yellow",
-        "label": "Figaro"
+        "label": "Blitzen"
       }
     ],
     "correctColor": "blue",
-    "correctLabel": "Pluto",
+    "correctLabel": "Rudolph",
     "colorTrap": false
   },
   {
     "id": "D2",
-    "category": "GENERAL KNOWLEDGE",
-    "prompt": "How many continents are there?",
+    "category": "PHILIPPINES",
+    "prompt": "What is the Filipino word for the star shaped Christmas lantern?",
     "options": [
       {
         "color": "red",
-        "label": "5"
+        "label": "Kalesa"
       },
       {
         "color": "blue",
-        "label": "6"
+        "label": "Bayong"
       },
       {
         "color": "green",
-        "label": "7"
+        "label": "Parol"
       },
       {
         "color": "yellow",
-        "label": "8"
+        "label": "Salakot"
       }
     ],
     "correctColor": "green",
-    "correctLabel": "7",
+    "correctLabel": "Parol",
     "colorTrap": false
   },
   {
     "id": "D3",
-    "category": "BRAIN TEASER",
-    "prompt": "What goes up but never comes down?",
+    "category": "PUERTO RICO",
+    "prompt": "What language is the holiday greeting \"Feliz Navidad\" in?",
     "options": [
       {
         "color": "red",
-        "label": "A balloon"
+        "label": "Spanish"
       },
       {
         "color": "blue",
-        "label": "Your age"
+        "label": "French"
       },
       {
         "color": "green",
-        "label": "Smoke"
+        "label": "Italian"
       },
       {
         "color": "yellow",
-        "label": "A kite"
+        "label": "Portuguese"
       }
     ],
-    "correctColor": "blue",
-    "correctLabel": "Your age",
+    "correctColor": "red",
+    "correctLabel": "Spanish",
     "colorTrap": false
   }
 ];
@@ -111,404 +111,770 @@ export const PRIMARY_QUESTIONS: Record<PlayerName, GameQuestion[]> = {
   "Stephanny": [
     {
       "id": "Q1",
-      "category": "DISNEY CHARACTERS",
-      "prompt": "What is the name of the evil queen's enchanted object in \"Snow White\"?",
+      "category": "CHRISTMAS MOVIES & CARTOONS",
+      "prompt": "In \"Home Alone,\" what is the name of the boy accidentally left behind?",
       "options": [
         {
           "color": "red",
-          "label": "A crystal ball"
+          "label": "Buzz McCallister"
         },
         {
           "color": "blue",
-          "label": "A magic mirror"
+          "label": "Peter McCallister"
         },
         {
           "color": "green",
-          "label": "A spinning wheel"
+          "label": "Kevin McCallister"
         },
         {
           "color": "yellow",
-          "label": "A poisoned apple"
+          "label": "Fuller McCallister"
         }
       ],
-      "correctColor": "blue",
-      "correctLabel": "A magic mirror",
+      "correctColor": "green",
+      "correctLabel": "Kevin McCallister",
       "colorTrap": false
     },
     {
       "id": "Q2",
-      "category": "GENERAL KNOWLEDGE",
-      "prompt": "What is the capital of Japan?",
+      "category": "PHILIPPINES",
+      "prompt": "What is the name of the series of nine dawn masses leading up to Christmas in the Philippines?",
       "options": [
         {
           "color": "red",
-          "label": "Seoul"
+          "label": "Sinulog"
         },
         {
           "color": "blue",
-          "label": "Beijing"
+          "label": "Simbang Gabi"
         },
         {
           "color": "green",
-          "label": "Tokyo"
+          "label": "Santacruzan"
         },
         {
           "color": "yellow",
-          "label": "Bangkok"
+          "label": "Pahiyas"
         }
       ],
-      "correctColor": "green",
-      "correctLabel": "Tokyo",
+      "correctColor": "blue",
+      "correctLabel": "Simbang Gabi",
       "colorTrap": false
     },
     {
       "id": "Q3",
-      "category": "POP CULTURE",
-      "prompt": "Which band performed \"Bohemian Rhapsody\"?",
+      "category": "CHRISTMAS MUSIC",
+      "prompt": "Which singer recorded \"All I Want for Christmas Is You\" in 1994?",
       "options": [
         {
           "color": "red",
-          "label": "The Beatles"
+          "label": "Mariah Carey"
         },
         {
           "color": "blue",
-          "label": "Queen"
+          "label": "Whitney Houston"
         },
         {
           "color": "green",
-          "label": "Led Zeppelin"
+          "label": "Celine Dion"
         },
         {
           "color": "yellow",
-          "label": "Pink Floyd"
+          "label": "Madonna"
         }
       ],
-      "correctColor": "blue",
-      "correctLabel": "Queen",
+      "correctColor": "red",
+      "correctLabel": "Mariah Carey",
       "colorTrap": false
     },
     {
       "id": "Q4",
-      "category": "GEOGRAPHY",
-      "prompt": "What is the longest mountain range in the world?",
+      "category": "PUERTO RICO",
+      "prompt": "Puerto Rican pasteles are traditionally wrapped in what before they are boiled?",
       "options": [
         {
           "color": "red",
-          "label": "Rockies"
+          "label": "Corn husks"
         },
         {
           "color": "blue",
-          "label": "Andes"
+          "label": "Palm fronds"
         },
         {
           "color": "green",
-          "label": "Himalayas"
+          "label": "Grape leaves"
         },
         {
           "color": "yellow",
-          "label": "Alps"
+          "label": "Banana leaves"
         }
       ],
-      "correctColor": "blue",
-      "correctLabel": "Andes",
+      "correctColor": "yellow",
+      "correctLabel": "Banana leaves",
       "colorTrap": false
     },
     {
       "id": "Q5",
-      "category": "BRAIN TEASER",
-      "prompt": "What question can you never honestly answer yes to?",
+      "category": "WINTER & NATURE",
+      "prompt": "**[COLOR TRAP]** What color are the berries on a traditional Christmas holly?",
       "options": [
         {
           "color": "red",
-          "label": "Are you asleep?"
-        },
-        {
-          "color": "blue",
-          "label": "Are you lying?"
-        },
-        {
-          "color": "green",
-          "label": "Are you hungry?"
-        },
-        {
-          "color": "yellow",
-          "label": "Are you lost?"
-        }
-      ],
-      "correctColor": "red",
-      "correctLabel": "Are you asleep?",
-      "colorTrap": false
-    },
-    {
-      "id": "Q6",
-      "category": "FOOD & CUISINE",
-      "prompt": "**[COLOR TRAP]** What color is the inside pulp of a passion fruit?",
-      "options": [
-        {
-          "color": "red",
-          "label": "Purple"
-        },
-        {
-          "color": "blue",
-          "label": "Yellow"
-        },
-        {
-          "color": "green",
-          "label": "Orange"
-        },
-        {
-          "color": "yellow",
           "label": "Green"
+        },
+        {
+          "color": "blue",
+          "label": "Red"
+        },
+        {
+          "color": "green",
+          "label": "Black"
+        },
+        {
+          "color": "yellow",
+          "label": "Yellow"
         }
       ],
-      "correctColor": "green",
-      "correctLabel": "Orange",
+      "correctColor": "blue",
+      "correctLabel": "Red",
       "colorTrap": true
     },
     {
-      "id": "Q7",
-      "category": "DISNEY CHARACTERS",
-      "prompt": "Who is Ariel's father in \"The Little Mermaid\"?",
+      "id": "Q6",
+      "category": "UNITED STATES",
+      "prompt": "In what year was the picture book \"The Elf on the Shelf\" first published?",
       "options": [
         {
           "color": "red",
-          "label": "King Triton"
+          "label": "1985"
         },
         {
           "color": "blue",
-          "label": "King Neptune"
+          "label": "1995"
         },
         {
           "color": "green",
-          "label": "King Poseidon"
+          "label": "2015"
         },
         {
           "color": "yellow",
-          "label": "King Francis"
+          "label": "2005"
+        }
+      ],
+      "correctColor": "yellow",
+      "correctLabel": "2005",
+      "colorTrap": false
+    },
+    {
+      "id": "Q7",
+      "category": "HOLIDAY FOOD",
+      "prompt": "Which warm spice is traditionally grated over a cup of eggnog?",
+      "options": [
+        {
+          "color": "red",
+          "label": "Nutmeg"
+        },
+        {
+          "color": "blue",
+          "label": "Paprika"
+        },
+        {
+          "color": "green",
+          "label": "Cumin"
+        },
+        {
+          "color": "yellow",
+          "label": "Turmeric"
         }
       ],
       "correctColor": "red",
-      "correctLabel": "King Triton",
+      "correctLabel": "Nutmeg",
       "colorTrap": false
     },
     {
       "id": "Q8",
-      "category": "CULTURE",
-      "prompt": "What is the name of the traditional Filipino bamboo dance where dancers hop between clapping poles?",
+      "category": "CHRISTMAS MOVIES & CARTOONS",
+      "prompt": "In \"Elf,\" where was Buddy raised by Santa's elves?",
       "options": [
         {
           "color": "red",
-          "label": "Tinikling"
+          "label": "Iceland"
         },
         {
           "color": "blue",
-          "label": "Itik-Itik"
+          "label": "Finland"
         },
         {
           "color": "green",
-          "label": "Pandanggo"
+          "label": "The North Pole"
         },
         {
           "color": "yellow",
-          "label": "Subli"
+          "label": "Greenland"
         }
       ],
-      "correctColor": "red",
-      "correctLabel": "Tinikling",
+      "correctColor": "green",
+      "correctLabel": "The North Pole",
       "colorTrap": false
     },
     {
       "id": "Q9",
-      "category": "SCIENCE & NATURE",
-      "prompt": "What is the largest species of big cat?",
+      "category": "PHILIPPINES",
+      "prompt": "What is the Filipino word for Christmas?",
       "options": [
         {
           "color": "red",
-          "label": "Lion"
+          "label": "Salamat"
         },
         {
           "color": "blue",
-          "label": "Tiger"
+          "label": "Kaarawan"
         },
         {
           "color": "green",
-          "label": "Jaguar"
+          "label": "Bagong Taon"
         },
         {
           "color": "yellow",
-          "label": "Leopard"
+          "label": "Pasko"
         }
       ],
-      "correctColor": "blue",
-      "correctLabel": "Tiger",
+      "correctColor": "yellow",
+      "correctLabel": "Pasko",
       "colorTrap": false
     },
     {
       "id": "Q10",
       "category": "TEAM PERSONALIZED",
-      "prompt": "Which team member works ops out of Puerto Rico alongside Giann and Stephanny?",
+      "prompt": "Which teammate is based in Puerto Rico, where the Christmas parties start right after Thanksgiving?",
       "options": [
         {
           "color": "red",
-          "label": "Lyka"
+          "label": "Francisco"
         },
         {
           "color": "blue",
-          "label": "Jenny"
+          "label": "Lyka"
         },
         {
           "color": "green",
-          "label": "Francisco"
+          "label": "Jenny"
         },
         {
           "color": "yellow",
           "label": "Susie"
         }
       ],
-      "correctColor": "green",
+      "correctColor": "red",
       "correctLabel": "Francisco",
       "colorTrap": false
     },
     {
       "id": "Q11",
-      "category": "GENERAL KNOWLEDGE",
-      "prompt": "What is the smallest country in the world by land area?",
+      "category": "CHRISTMAS MUSIC",
+      "prompt": "In which country was the carol \"Silent Night\" first performed in 1818?",
       "options": [
         {
           "color": "red",
-          "label": "Monaco"
+          "label": "Germany"
         },
         {
           "color": "blue",
-          "label": "San Marino"
+          "label": "Austria"
         },
         {
           "color": "green",
-          "label": "Vatican City"
+          "label": "England"
         },
         {
           "color": "yellow",
-          "label": "Liechtenstein"
+          "label": "Switzerland"
         }
       ],
-      "correctColor": "green",
-      "correctLabel": "Vatican City",
+      "correctColor": "blue",
+      "correctLabel": "Austria",
       "colorTrap": false
     },
     {
       "id": "Q12",
-      "category": "DISNEY CHARACTERS",
-      "prompt": "Who is the villain in \"Sleeping Beauty\"?",
+      "category": "PUERTO RICO",
+      "prompt": "How many strings does the cuatro, Puerto Rico's national instrument, have?",
       "options": [
         {
           "color": "red",
-          "label": "Ursula"
+          "label": "4"
         },
         {
           "color": "blue",
-          "label": "Maleficent"
+          "label": "6"
         },
         {
           "color": "green",
-          "label": "Cruella de Vil"
+          "label": "10"
         },
         {
           "color": "yellow",
-          "label": "Gaston"
+          "label": "12"
         }
       ],
-      "correctColor": "blue",
-      "correctLabel": "Maleficent",
+      "correctColor": "green",
+      "correctLabel": "10",
       "colorTrap": false
     },
     {
       "id": "Q13",
-      "category": "BRAIN TEASER",
-      "prompt": "What has a face and two hands but no arms or legs?",
+      "category": "CHRISTMAS MOVIES & CARTOONS",
+      "prompt": "In \"The Polar Express,\" which gift does the boy choose from Santa's sleigh?",
       "options": [
         {
           "color": "red",
-          "label": "A doll"
+          "label": "A toy train"
         },
         {
           "color": "blue",
-          "label": "A clock"
+          "label": "A sleigh bell"
         },
         {
           "color": "green",
-          "label": "A mannequin"
+          "label": "A snow globe"
         },
         {
           "color": "yellow",
-          "label": "A statue"
+          "label": "A golden whistle"
         }
       ],
       "correctColor": "blue",
-      "correctLabel": "A clock",
+      "correctLabel": "A sleigh bell",
       "colorTrap": false
     }
   ],
   "Giann": [
     {
       "id": "Q14",
-      "category": "DISNEY CHARACTERS",
-      "prompt": "In \"Beauty and the Beast,\" what household object is Lumiere?",
+      "category": "CHRISTMAS MOVIES & CARTOONS",
+      "prompt": "Who narrated the 1964 stop motion special \"Rudolph the Red Nosed Reindeer\" as Sam the Snowman?",
       "options": [
         {
           "color": "red",
-          "label": "A clock"
+          "label": "Bing Crosby"
         },
         {
           "color": "blue",
-          "label": "A candelabra"
+          "label": "Jimmy Durante"
         },
         {
           "color": "green",
-          "label": "A teapot"
+          "label": "Burl Ives"
         },
         {
           "color": "yellow",
-          "label": "A wardrobe"
+          "label": "Fred Astaire"
         }
       ],
-      "correctColor": "blue",
-      "correctLabel": "A candelabra",
+      "correctColor": "green",
+      "correctLabel": "Burl Ives",
       "colorTrap": false
     },
     {
       "id": "Q15",
-      "category": "POP CULTURE",
-      "prompt": "What is the best selling video game console of all time?",
+      "category": "HOLIDAY FOOD",
+      "prompt": "Which nut is the main ingredient in marzipan?",
       "options": [
         {
           "color": "red",
-          "label": "PlayStation 2"
+          "label": "Walnuts"
         },
         {
           "color": "blue",
-          "label": "Nintendo Switch"
+          "label": "Almonds"
         },
         {
           "color": "green",
-          "label": "Xbox 360"
+          "label": "Pecans"
         },
         {
           "color": "yellow",
-          "label": "Wii"
+          "label": "Cashews"
         }
       ],
-      "correctColor": "red",
-      "correctLabel": "PlayStation 2",
+      "correctColor": "blue",
+      "correctLabel": "Almonds",
       "colorTrap": false
     },
     {
       "id": "Q16",
-      "category": "GEOGRAPHY",
-      "prompt": "**[COLOR TRAP]** What color are most of the feathers on Florida's state bird, the mockingbird?",
+      "category": "PHILIPPINES",
+      "prompt": "**[COLOR TRAP]** What color is the wax coating on a Filipino Christmas queso de bola, the Edam cheese ball?",
       "options": [
         {
           "color": "red",
-          "label": "Blue"
+          "label": "Yellow"
+        },
+        {
+          "color": "blue",
+          "label": "Green"
+        },
+        {
+          "color": "green",
+          "label": "Black"
+        },
+        {
+          "color": "yellow",
+          "label": "Red"
+        }
+      ],
+      "correctColor": "yellow",
+      "correctLabel": "Red",
+      "colorTrap": true
+    },
+    {
+      "id": "Q17",
+      "category": "PUERTO RICO",
+      "prompt": "Which Puerto Rican born singer wrote and recorded the holiday hit \"Feliz Navidad\"?",
+      "options": [
+        {
+          "color": "red",
+          "label": "Ricky Martin"
+        },
+        {
+          "color": "blue",
+          "label": "José Feliciano"
+        },
+        {
+          "color": "green",
+          "label": "Marc Anthony"
+        },
+        {
+          "color": "yellow",
+          "label": "Tito Puente"
+        }
+      ],
+      "correctColor": "blue",
+      "correctLabel": "José Feliciano",
+      "colorTrap": false
+    },
+    {
+      "id": "Q18",
+      "category": "UNITED STATES",
+      "prompt": "In what year did Christmas become a federal holiday in the United States?",
+      "options": [
+        {
+          "color": "red",
+          "label": "1776"
+        },
+        {
+          "color": "blue",
+          "label": "1920"
+        },
+        {
+          "color": "green",
+          "label": "1870"
+        },
+        {
+          "color": "yellow",
+          "label": "1945"
+        }
+      ],
+      "correctColor": "green",
+      "correctLabel": "1870",
+      "colorTrap": false
+    },
+    {
+      "id": "Q19",
+      "category": "CHRISTMAS MUSIC",
+      "prompt": "Which composer wrote the ballet \"The Nutcracker\"?",
+      "options": [
+        {
+          "color": "red",
+          "label": "Tchaikovsky"
+        },
+        {
+          "color": "blue",
+          "label": "Mozart"
+        },
+        {
+          "color": "green",
+          "label": "Beethoven"
+        },
+        {
+          "color": "yellow",
+          "label": "Vivaldi"
+        }
+      ],
+      "correctColor": "red",
+      "correctLabel": "Tchaikovsky",
+      "colorTrap": false
+    },
+    {
+      "id": "Q20",
+      "category": "WINTER & NATURE",
+      "prompt": "How many sides does a typical snowflake crystal have?",
+      "options": [
+        {
+          "color": "red",
+          "label": "4"
+        },
+        {
+          "color": "blue",
+          "label": "5"
+        },
+        {
+          "color": "green",
+          "label": "8"
+        },
+        {
+          "color": "yellow",
+          "label": "6"
+        }
+      ],
+      "correctColor": "yellow",
+      "correctLabel": "6",
+      "colorTrap": false
+    },
+    {
+      "id": "Q21",
+      "category": "CHRISTMAS MOVIES & CARTOONS",
+      "prompt": "In \"How the Grinch Stole Christmas!\" what is the name of the Grinch's loyal dog?",
+      "options": [
+        {
+          "color": "red",
+          "label": "Spot"
+        },
+        {
+          "color": "blue",
+          "label": "Max"
+        },
+        {
+          "color": "green",
+          "label": "Rufus"
+        },
+        {
+          "color": "yellow",
+          "label": "Fido"
+        }
+      ],
+      "correctColor": "blue",
+      "correctLabel": "Max",
+      "colorTrap": false
+    },
+    {
+      "id": "Q22",
+      "category": "PUERTO RICO",
+      "prompt": "Which January 6 holiday, known in Spanish as Día de los Reyes Magos, is a big gift giving day in Puerto Rico?",
+      "options": [
+        {
+          "color": "red",
+          "label": "Boxing Day"
+        },
+        {
+          "color": "blue",
+          "label": "Labor Day"
+        },
+        {
+          "color": "green",
+          "label": "Three Kings Day"
+        },
+        {
+          "color": "yellow",
+          "label": "Day of the Dead"
+        }
+      ],
+      "correctColor": "green",
+      "correctLabel": "Three Kings Day",
+      "colorTrap": false
+    },
+    {
+      "id": "Q23",
+      "category": "TEAM PERSONALIZED",
+      "prompt": "Susie's dog Roo is a Shorkie Poo, a mix of a Shih Tzu, a Yorkshire Terrier, and which other breed?",
+      "options": [
+        {
+          "color": "red",
+          "label": "Poodle"
+        },
+        {
+          "color": "blue",
+          "label": "Beagle"
+        },
+        {
+          "color": "green",
+          "label": "Pug"
+        },
+        {
+          "color": "yellow",
+          "label": "Corgi"
+        }
+      ],
+      "correctColor": "red",
+      "correctLabel": "Poodle",
+      "colorTrap": false
+    },
+    {
+      "id": "Q24",
+      "category": "HOLIDAY FOOD",
+      "prompt": "What is the traditional French Christmas cake that is rolled and decorated to look like a log?",
+      "options": [
+        {
+          "color": "red",
+          "label": "Panettone"
+        },
+        {
+          "color": "blue",
+          "label": "Stollen"
+        },
+        {
+          "color": "green",
+          "label": "Mince pie"
+        },
+        {
+          "color": "yellow",
+          "label": "Bûche de Noël"
+        }
+      ],
+      "correctColor": "yellow",
+      "correctLabel": "Bûche de Noël",
+      "colorTrap": false
+    },
+    {
+      "id": "Q25",
+      "category": "PHILIPPINES",
+      "prompt": "Which translucent shell is often used to make Filipino parol lanterns and window panes?",
+      "options": [
+        {
+          "color": "red",
+          "label": "Abalone"
+        },
+        {
+          "color": "blue",
+          "label": "Capiz"
+        },
+        {
+          "color": "green",
+          "label": "Cowrie"
+        },
+        {
+          "color": "yellow",
+          "label": "Conch"
+        }
+      ],
+      "correctColor": "blue",
+      "correctLabel": "Capiz",
+      "colorTrap": false
+    },
+    {
+      "id": "Q26",
+      "category": "UNITED STATES",
+      "prompt": "Which organization has tracked Santa's Christmas Eve flight for families since 1955?",
+      "options": [
+        {
+          "color": "red",
+          "label": "NASA"
+        },
+        {
+          "color": "blue",
+          "label": "FAA"
+        },
+        {
+          "color": "green",
+          "label": "NORAD"
+        },
+        {
+          "color": "yellow",
+          "label": "NOAA"
+        }
+      ],
+      "correctColor": "green",
+      "correctLabel": "NORAD",
+      "colorTrap": false
+    }
+  ],
+  "Francisco": [
+    {
+      "id": "Q27",
+      "category": "CHRISTMAS MOVIES & CARTOONS",
+      "prompt": "Which actor plays Scott Calvin, who becomes Santa, in \"The Santa Clause\" (1994)?",
+      "options": [
+        {
+          "color": "red",
+          "label": "Jim Carrey"
+        },
+        {
+          "color": "blue",
+          "label": "Chevy Chase"
+        },
+        {
+          "color": "green",
+          "label": "Bill Murray"
+        },
+        {
+          "color": "yellow",
+          "label": "Tim Allen"
+        }
+      ],
+      "correctColor": "yellow",
+      "correctLabel": "Tim Allen",
+      "colorTrap": false
+    },
+    {
+      "id": "Q28",
+      "category": "PUERTO RICO",
+      "prompt": "What is the name of the slow roasted pork shoulder that is a centerpiece of a Puerto Rican Christmas?",
+      "options": [
+        {
+          "color": "red",
+          "label": "Ropa vieja"
+        },
+        {
+          "color": "blue",
+          "label": "Pernil"
+        },
+        {
+          "color": "green",
+          "label": "Carne guisada"
+        },
+        {
+          "color": "yellow",
+          "label": "Churrasco"
+        }
+      ],
+      "correctColor": "blue",
+      "correctLabel": "Pernil",
+      "colorTrap": false
+    },
+    {
+      "id": "Q29",
+      "category": "CHRISTMAS MUSIC",
+      "prompt": "Which unlikely duo recorded a famous holiday duet of \"The Little Drummer Boy\" in 1977?",
+      "options": [
+        {
+          "color": "red",
+          "label": "Bing Crosby and David Bowie"
+        },
+        {
+          "color": "blue",
+          "label": "Frank Sinatra and Elvis Presley"
+        },
+        {
+          "color": "green",
+          "label": "Dean Martin and Perry Como"
+        },
+        {
+          "color": "yellow",
+          "label": "Nat King Cole and Ella Fitzgerald"
+        }
+      ],
+      "correctColor": "red",
+      "correctLabel": "Bing Crosby and David Bowie",
+      "colorTrap": false
+    },
+    {
+      "id": "Q30",
+      "category": "PHILIPPINES",
+      "prompt": "**[COLOR TRAP]** What color is puto bumbong, the steamed rice treat sold outside Simbang Gabi masses?",
+      "options": [
+        {
+          "color": "red",
+          "label": "White"
         },
         {
           "color": "blue",
@@ -516,361 +882,675 @@ export const PRIMARY_QUESTIONS: Record<PlayerName, GameQuestion[]> = {
         },
         {
           "color": "green",
-          "label": "White"
+          "label": "Purple"
         },
         {
           "color": "yellow",
-          "label": "Gray"
+          "label": "Yellow"
         }
       ],
-      "correctColor": "yellow",
-      "correctLabel": "Gray",
+      "correctColor": "green",
+      "correctLabel": "Purple",
       "colorTrap": true
     },
     {
-      "id": "Q17",
-      "category": "FOOD & CUISINE",
-      "prompt": "Pastelillos, a popular Puerto Rican snack, are best described as what?",
+      "id": "Q31",
+      "category": "WINTER & NATURE",
+      "prompt": "What event marks the shortest day of the year in the Northern Hemisphere?",
       "options": [
         {
           "color": "red",
-          "label": "Fried empanada style turnovers"
+          "label": "Winter solstice"
         },
         {
           "color": "blue",
-          "label": "Sweet rice pudding"
+          "label": "Spring equinox"
         },
         {
           "color": "green",
-          "label": "Grilled corn cakes"
+          "label": "Summer solstice"
         },
         {
           "color": "yellow",
-          "label": "Stuffed plantain balls"
+          "label": "Autumn equinox"
         }
       ],
       "correctColor": "red",
-      "correctLabel": "Fried empanada style turnovers",
+      "correctLabel": "Winter solstice",
       "colorTrap": false
     },
     {
-      "id": "Q18",
-      "category": "BRAIN TEASER",
-      "prompt": "What invention lets you look right through a wall?",
+      "id": "Q32",
+      "category": "UNITED STATES",
+      "prompt": "Which cartoonist's drawings in Harper's Weekly helped shape America's image of Santa and put him at the North Pole?",
       "options": [
         {
           "color": "red",
-          "label": "A telescope"
+          "label": "Norman Rockwell"
         },
         {
           "color": "blue",
-          "label": "A window"
+          "label": "Charles Schulz"
         },
         {
           "color": "green",
-          "label": "A mirror"
+          "label": "Thomas Nast"
         },
         {
           "color": "yellow",
-          "label": "A periscope"
-        }
-      ],
-      "correctColor": "blue",
-      "correctLabel": "A window",
-      "colorTrap": false
-    },
-    {
-      "id": "Q19",
-      "category": "DISNEY CHARACTERS",
-      "prompt": "Who is the main villain in \"The Lion King\"?",
-      "options": [
-        {
-          "color": "red",
-          "label": "Zira"
-        },
-        {
-          "color": "blue",
-          "label": "Shenzi"
-        },
-        {
-          "color": "green",
-          "label": "Scar"
-        },
-        {
-          "color": "yellow",
-          "label": "Banzai"
+          "label": "Dr. Seuss"
         }
       ],
       "correctColor": "green",
-      "correctLabel": "Scar",
+      "correctLabel": "Thomas Nast",
       "colorTrap": false
     },
     {
-      "id": "Q20",
-      "category": "GENERAL KNOWLEDGE",
-      "prompt": "Which element has the chemical symbol \"Fe\"?",
+      "id": "Q33",
+      "category": "HOLIDAY FOOD",
+      "prompt": "How many fish dishes are traditionally served at the Italian American Christmas Eve feast?",
       "options": [
         {
           "color": "red",
-          "label": "Fluorine"
+          "label": "3"
         },
         {
           "color": "blue",
-          "label": "Iron"
+          "label": "7"
         },
         {
           "color": "green",
-          "label": "Francium"
+          "label": "5"
         },
         {
           "color": "yellow",
-          "label": "Lead"
+          "label": "12"
         }
       ],
       "correctColor": "blue",
-      "correctLabel": "Iron",
+      "correctLabel": "7",
       "colorTrap": false
     },
     {
-      "id": "Q21",
-      "category": "CULTURE",
-      "prompt": "What is the Puerto Rican term for a roadside food stand, often selling fritters and fresh juice?",
+      "id": "Q34",
+      "category": "CHRISTMAS MOVIES & CARTOONS",
+      "prompt": "In \"A Charlie Brown Christmas,\" what kind of tree does Charlie Brown pick out?",
       "options": [
         {
           "color": "red",
-          "label": "Chinchorro"
+          "label": "A tall silver aluminum tree"
         },
         {
           "color": "blue",
-          "label": "Kiosko"
+          "label": "A tiny, bare little tree"
         },
         {
           "color": "green",
-          "label": "Fonda"
+          "label": "A giant artificial pink tree"
         },
         {
           "color": "yellow",
-          "label": "Bodega"
+          "label": "A glittering gold tree"
         }
       ],
       "correctColor": "blue",
-      "correctLabel": "Kiosko",
+      "correctLabel": "A tiny, bare little tree",
       "colorTrap": false
     },
     {
-      "id": "Q22",
-      "category": "SCIENCE & NATURE",
-      "prompt": "What is the term for a baby kangaroo?",
-      "options": [
-        {
-          "color": "red",
-          "label": "Cub"
-        },
-        {
-          "color": "blue",
-          "label": "Joey"
-        },
-        {
-          "color": "green",
-          "label": "Kid"
-        },
-        {
-          "color": "yellow",
-          "label": "Pup"
-        }
-      ],
-      "correctColor": "blue",
-      "correctLabel": "Joey",
-      "colorTrap": false
-    },
-    {
-      "id": "Q23",
+      "id": "Q35",
       "category": "TEAM PERSONALIZED",
-      "prompt": "What nickname does Susie use for her sons, borrowed from Winnie the Pooh?",
+      "prompt": "Besides Florida and Puerto Rico, which country is home to part of the team and famous for giant glowing parol lanterns?",
       "options": [
         {
           "color": "red",
-          "label": "Piglet"
+          "label": "Mexico"
         },
         {
           "color": "blue",
-          "label": "Tigger"
+          "label": "Brazil"
         },
         {
           "color": "green",
-          "label": "Roo"
+          "label": "Philippines"
         },
         {
           "color": "yellow",
-          "label": "Eeyore"
+          "label": "Spain"
         }
       ],
       "correctColor": "green",
-      "correctLabel": "Roo",
+      "correctLabel": "Philippines",
       "colorTrap": false
     },
     {
-      "id": "Q24",
-      "category": "POP CULTURE",
-      "prompt": "What was the first Pixar film ever released?",
+      "id": "Q36",
+      "category": "PUERTO RICO",
+      "prompt": "The Fiestas de la Calle San Sebastián, which close out Puerto Rico's long holiday season in January, take place in which city?",
       "options": [
         {
           "color": "red",
-          "label": "A Bug's Life"
+          "label": "Ponce"
         },
         {
           "color": "blue",
-          "label": "Toy Story"
+          "label": "Mayagüez"
         },
         {
           "color": "green",
-          "label": "Monsters, Inc."
+          "label": "Arecibo"
         },
         {
           "color": "yellow",
-          "label": "Finding Nemo"
+          "label": "San Juan"
+        }
+      ],
+      "correctColor": "yellow",
+      "correctLabel": "San Juan",
+      "colorTrap": false
+    },
+    {
+      "id": "Q37",
+      "category": "CHRISTMAS MUSIC",
+      "prompt": "Who recorded the 1958 hit \"Rockin' Around the Christmas Tree\" at just 13 years old?",
+      "options": [
+        {
+          "color": "red",
+          "label": "Brenda Lee"
+        },
+        {
+          "color": "blue",
+          "label": "Dolly Parton"
+        },
+        {
+          "color": "green",
+          "label": "Patsy Cline"
+        },
+        {
+          "color": "yellow",
+          "label": "Connie Francis"
+        }
+      ],
+      "correctColor": "red",
+      "correctLabel": "Brenda Lee",
+      "colorTrap": false
+    },
+    {
+      "id": "Q38",
+      "category": "UNITED STATES",
+      "prompt": "Which state produces the most Christmas trees in the country?",
+      "options": [
+        {
+          "color": "red",
+          "label": "Michigan"
+        },
+        {
+          "color": "blue",
+          "label": "Oregon"
+        },
+        {
+          "color": "green",
+          "label": "Vermont"
+        },
+        {
+          "color": "yellow",
+          "label": "Maine"
         }
       ],
       "correctColor": "blue",
-      "correctLabel": "Toy Story",
+      "correctLabel": "Oregon",
       "colorTrap": false
     },
     {
-      "id": "Q25",
-      "category": "DISNEY CHARACTERS",
-      "prompt": "What is the name of Aladdin's pet monkey?",
+      "id": "Q39",
+      "category": "PHILIPPINES",
+      "prompt": "What is the name of the big Christmas Eve feast Filipino families enjoy after midnight mass?",
       "options": [
         {
           "color": "red",
-          "label": "Rajah"
+          "label": "Merienda"
         },
         {
           "color": "blue",
-          "label": "Iago"
+          "label": "Media Noche"
         },
         {
           "color": "green",
-          "label": "Abu"
+          "label": "Noche Buena"
         },
         {
           "color": "yellow",
-          "label": "Zazu"
+          "label": "Pulutan"
         }
       ],
       "correctColor": "green",
-      "correctLabel": "Abu",
-      "colorTrap": false
-    },
-    {
-      "id": "Q26",
-      "category": "GEOGRAPHY",
-      "prompt": "What island group does the Philippine capital, Manila, belong to?",
-      "options": [
-        {
-          "color": "red",
-          "label": "Visayas"
-        },
-        {
-          "color": "blue",
-          "label": "Mindanao"
-        },
-        {
-          "color": "green",
-          "label": "Luzon"
-        },
-        {
-          "color": "yellow",
-          "label": "Palawan"
-        }
-      ],
-      "correctColor": "green",
-      "correctLabel": "Luzon",
+      "correctLabel": "Noche Buena",
       "colorTrap": false
     }
   ],
-  "Francisco": [
+  "Lyka": [
     {
-      "id": "Q27",
-      "category": "DISNEY CHARACTERS",
-      "prompt": "In \"Cinderella,\" what time does the magic spell break?",
+      "id": "Q40",
+      "category": "CHRISTMAS MOVIES & CARTOONS",
+      "prompt": "In \"The Nightmare Before Christmas,\" who is the Pumpkin King of Halloween Town?",
       "options": [
         {
           "color": "red",
-          "label": "10 PM"
+          "label": "Oogie Boogie"
         },
         {
           "color": "blue",
-          "label": "Midnight"
+          "label": "Jack Skellington"
         },
         {
           "color": "green",
-          "label": "11 PM"
+          "label": "Sally"
         },
         {
           "color": "yellow",
-          "label": "Dawn"
+          "label": "Zero"
         }
       ],
       "correctColor": "blue",
-      "correctLabel": "Midnight",
+      "correctLabel": "Jack Skellington",
       "colorTrap": false
     },
     {
-      "id": "Q28",
-      "category": "GENERAL KNOWLEDGE",
-      "prompt": "Who painted the Mona Lisa?",
+      "id": "Q41",
+      "category": "WINTER & NATURE",
+      "prompt": "What are reindeer called in North America?",
       "options": [
         {
           "color": "red",
-          "label": "Michelangelo"
+          "label": "Elk"
         },
         {
           "color": "blue",
-          "label": "Leonardo da Vinci"
+          "label": "Moose"
         },
         {
           "color": "green",
-          "label": "Raphael"
+          "label": "Bison"
         },
         {
           "color": "yellow",
-          "label": "Donatello"
+          "label": "Caribou"
         }
       ],
-      "correctColor": "blue",
-      "correctLabel": "Leonardo da Vinci",
+      "correctColor": "yellow",
+      "correctLabel": "Caribou",
       "colorTrap": false
     },
     {
-      "id": "Q29",
-      "category": "BRAIN TEASER",
-      "prompt": "What has many keys but can't open a single lock?",
+      "id": "Q42",
+      "category": "PUERTO RICO",
+      "prompt": "Guavate, famous for its roadside roast pork restaurants, is a barrio of which Puerto Rican town?",
       "options": [
         {
           "color": "red",
-          "label": "A keychain"
+          "label": "Cayey"
         },
         {
           "color": "blue",
-          "label": "A piano"
+          "label": "Fajardo"
         },
         {
           "color": "green",
-          "label": "A map"
+          "label": "Humacao"
         },
         {
           "color": "yellow",
-          "label": "A safe"
+          "label": "Aguadilla"
         }
       ],
-      "correctColor": "blue",
-      "correctLabel": "A piano",
+      "correctColor": "red",
+      "correctLabel": "Cayey",
       "colorTrap": false
     },
     {
-      "id": "Q30",
-      "category": "FOOD & CUISINE",
-      "prompt": "**[COLOR TRAP]** What color is traditional Puerto Rican sofrito, the base used in many dishes?",
+      "id": "Q43",
+      "category": "HOLIDAY FOOD",
+      "prompt": "**[COLOR TRAP]** A classic candy cane has white stripes alternating with which color?",
+      "options": [
+        {
+          "color": "red",
+          "label": "Blue"
+        },
+        {
+          "color": "blue",
+          "label": "Yellow"
+        },
+        {
+          "color": "green",
+          "label": "Red"
+        },
+        {
+          "color": "yellow",
+          "label": "Green"
+        }
+      ],
+      "correctColor": "green",
+      "correctLabel": "Red",
+      "colorTrap": true
+    },
+    {
+      "id": "Q44",
+      "category": "PHILIPPINES",
+      "prompt": "Which Filipino singer is so tied to the holidays that his 1990 song \"Christmas in Our Hearts\" is the unofficial start of the season?",
+      "options": [
+        {
+          "color": "red",
+          "label": "Gary Valenciano"
+        },
+        {
+          "color": "blue",
+          "label": "Jose Mari Chan"
+        },
+        {
+          "color": "green",
+          "label": "Regine Velasquez"
+        },
+        {
+          "color": "yellow",
+          "label": "Freddie Aguilar"
+        }
+      ],
+      "correctColor": "blue",
+      "correctLabel": "Jose Mari Chan",
+      "colorTrap": false
+    },
+    {
+      "id": "Q45",
+      "category": "CHRISTMAS MUSIC",
+      "prompt": "Which holiday song was reportedly the first one played in space, by the Gemini 6 astronauts in 1965?",
+      "options": [
+        {
+          "color": "red",
+          "label": "Silent Night"
+        },
+        {
+          "color": "blue",
+          "label": "Deck the Halls"
+        },
+        {
+          "color": "green",
+          "label": "Jingle Bells"
+        },
+        {
+          "color": "yellow",
+          "label": "Joy to the World"
+        }
+      ],
+      "correctColor": "green",
+      "correctLabel": "Jingle Bells",
+      "colorTrap": false
+    },
+    {
+      "id": "Q46",
+      "category": "UNITED STATES",
+      "prompt": "Which city's suburbs are the setting for the McCallister family home in \"Home Alone\"?",
+      "options": [
+        {
+          "color": "red",
+          "label": "Chicago"
+        },
+        {
+          "color": "blue",
+          "label": "New York"
+        },
+        {
+          "color": "green",
+          "label": "Boston"
+        },
+        {
+          "color": "yellow",
+          "label": "Denver"
+        }
+      ],
+      "correctColor": "red",
+      "correctLabel": "Chicago",
+      "colorTrap": false
+    },
+    {
+      "id": "Q47",
+      "category": "TEAM PERSONALIZED",
+      "prompt": "Susie's accounting team still talks about their trivia night disaster. Which game show style did they bomb?",
+      "options": [
+        {
+          "color": "red",
+          "label": "Family Feud style"
+        },
+        {
+          "color": "blue",
+          "label": "Jeopardy style"
+        },
+        {
+          "color": "green",
+          "label": "Wheel of Fortune style"
+        },
+        {
+          "color": "yellow",
+          "label": "Trivial Pursuit style"
+        }
+      ],
+      "correctColor": "blue",
+      "correctLabel": "Jeopardy style",
+      "colorTrap": false
+    },
+    {
+      "id": "Q48",
+      "category": "CHRISTMAS MOVIES & CARTOONS",
+      "prompt": "In the 1969 TV special \"Frosty the Snowman,\" what brings Frosty to life?",
+      "options": [
+        {
+          "color": "red",
+          "label": "A wizard's wand"
+        },
+        {
+          "color": "blue",
+          "label": "A golden bell"
+        },
+        {
+          "color": "green",
+          "label": "A magic hat"
+        },
+        {
+          "color": "yellow",
+          "label": "A glowing star"
+        }
+      ],
+      "correctColor": "green",
+      "correctLabel": "A magic hat",
+      "colorTrap": false
+    },
+    {
+      "id": "Q49",
+      "category": "PHILIPPINES",
+      "prompt": "By what date must Philippine employers pay the legally required 13th month pay?",
+      "options": [
+        {
+          "color": "red",
+          "label": "December 1"
+        },
+        {
+          "color": "blue",
+          "label": "December 15"
+        },
+        {
+          "color": "green",
+          "label": "December 31"
+        },
+        {
+          "color": "yellow",
+          "label": "December 24"
+        }
+      ],
+      "correctColor": "yellow",
+      "correctLabel": "December 24",
+      "colorTrap": false
+    },
+    {
+      "id": "Q50",
+      "category": "PUERTO RICO",
+      "prompt": "Which rice dish cooked with pigeon peas is a staple on Puerto Rican holiday tables?",
+      "options": [
+        {
+          "color": "red",
+          "label": "Paella"
+        },
+        {
+          "color": "blue",
+          "label": "Arroz con gandules"
+        },
+        {
+          "color": "green",
+          "label": "Moros y cristianos"
+        },
+        {
+          "color": "yellow",
+          "label": "Risotto"
+        }
+      ],
+      "correctColor": "blue",
+      "correctLabel": "Arroz con gandules",
+      "colorTrap": false
+    },
+    {
+      "id": "Q51",
+      "category": "HOLIDAY FOOD",
+      "prompt": "Which country is famous for panettone, the tall sweet fruit bread baked at Christmas?",
+      "options": [
+        {
+          "color": "red",
+          "label": "Italy"
+        },
+        {
+          "color": "blue",
+          "label": "France"
+        },
+        {
+          "color": "green",
+          "label": "Spain"
+        },
+        {
+          "color": "yellow",
+          "label": "Germany"
+        }
+      ],
+      "correctColor": "red",
+      "correctLabel": "Italy",
+      "colorTrap": false
+    },
+    {
+      "id": "Q52",
+      "category": "WINTER & NATURE",
+      "prompt": "Which country is credited with starting the tradition of the decorated Christmas tree?",
+      "options": [
+        {
+          "color": "red",
+          "label": "England"
+        },
+        {
+          "color": "blue",
+          "label": "Sweden"
+        },
+        {
+          "color": "green",
+          "label": "Germany"
+        },
+        {
+          "color": "yellow",
+          "label": "Canada"
+        }
+      ],
+      "correctColor": "green",
+      "correctLabel": "Germany",
+      "colorTrap": false
+    }
+  ],
+  "Jenny": [
+    {
+      "id": "Q53",
+      "category": "CHRISTMAS MOVIES & CARTOONS",
+      "prompt": "In \"Mickey's Christmas Carol,\" which Disney character plays Ebenezer Scrooge?",
+      "options": [
+        {
+          "color": "red",
+          "label": "Donald Duck"
+        },
+        {
+          "color": "blue",
+          "label": "Scrooge McDuck"
+        },
+        {
+          "color": "green",
+          "label": "Goofy"
+        },
+        {
+          "color": "yellow",
+          "label": "Pete"
+        }
+      ],
+      "correctColor": "blue",
+      "correctLabel": "Scrooge McDuck",
+      "colorTrap": false
+    },
+    {
+      "id": "Q54",
+      "category": "UNITED STATES",
+      "prompt": "In Hawaiian, what does \"Mele Kalikimaka\" mean?",
+      "options": [
+        {
+          "color": "red",
+          "label": "Happy New Year"
+        },
+        {
+          "color": "blue",
+          "label": "Thank you"
+        },
+        {
+          "color": "green",
+          "label": "Good morning"
+        },
+        {
+          "color": "yellow",
+          "label": "Merry Christmas"
+        }
+      ],
+      "correctColor": "yellow",
+      "correctLabel": "Merry Christmas",
+      "colorTrap": false
+    },
+    {
+      "id": "Q55",
+      "category": "CHRISTMAS MUSIC",
+      "prompt": "Which singer's smooth 1961 recording of \"The Christmas Song\" is the version most people know?",
+      "options": [
+        {
+          "color": "red",
+          "label": "Frank Sinatra"
+        },
+        {
+          "color": "blue",
+          "label": "Tony Bennett"
+        },
+        {
+          "color": "green",
+          "label": "Nat King Cole"
+        },
+        {
+          "color": "yellow",
+          "label": "Perry Como"
+        }
+      ],
+      "correctColor": "green",
+      "correctLabel": "Nat King Cole",
+      "colorTrap": false
+    },
+    {
+      "id": "Q56",
+      "category": "UNITED STATES",
+      "prompt": "**[COLOR TRAP]** On a Kwanzaa kinara, what color are the three candles on the right side?",
       "options": [
         {
           "color": "red",
@@ -878,11 +1558,11 @@ export const PRIMARY_QUESTIONS: Record<PlayerName, GameQuestion[]> = {
         },
         {
           "color": "blue",
-          "label": "Orange"
+          "label": "Black"
         },
         {
           "color": "green",
-          "label": "Yellow"
+          "label": "Blue"
         },
         {
           "color": "yellow",
@@ -894,917 +1574,237 @@ export const PRIMARY_QUESTIONS: Record<PlayerName, GameQuestion[]> = {
       "colorTrap": true
     },
     {
-      "id": "Q31",
-      "category": "CULTURE",
-      "prompt": "What is the name for a traditional Filipino nipa hut, often built on stilts?",
-      "options": [
-        {
-          "color": "red",
-          "label": "Bahay na bato"
-        },
-        {
-          "color": "blue",
-          "label": "Bahay kubo"
-        },
-        {
-          "color": "green",
-          "label": "Sari-sari"
-        },
-        {
-          "color": "yellow",
-          "label": "Balangay"
-        }
-      ],
-      "correctColor": "blue",
-      "correctLabel": "Bahay kubo",
-      "colorTrap": false
-    },
-    {
-      "id": "Q32",
-      "category": "SCIENCE & NATURE",
-      "prompt": "What is the only continent with no native reptiles or snakes?",
-      "options": [
-        {
-          "color": "red",
-          "label": "Australia"
-        },
-        {
-          "color": "blue",
-          "label": "Antarctica"
-        },
-        {
-          "color": "green",
-          "label": "Europe"
-        },
-        {
-          "color": "yellow",
-          "label": "Asia"
-        }
-      ],
-      "correctColor": "blue",
-      "correctLabel": "Antarctica",
-      "colorTrap": false
-    },
-    {
-      "id": "Q33",
-      "category": "DISNEY CHARACTERS",
-      "prompt": "What is the name of Belle's father in \"Beauty and the Beast\"?",
-      "options": [
-        {
-          "color": "red",
-          "label": "Maurice"
-        },
-        {
-          "color": "blue",
-          "label": "Gaston"
-        },
-        {
-          "color": "green",
-          "label": "Lumiere"
-        },
-        {
-          "color": "yellow",
-          "label": "Phillipe"
-        }
-      ],
-      "correctColor": "red",
-      "correctLabel": "Maurice",
-      "colorTrap": false
-    },
-    {
-      "id": "Q34",
-      "category": "TEAM PERSONALIZED",
-      "prompt": "Besides the US territory of Puerto Rico, what other country does this team's footprint span, along with the mainland US?",
-      "options": [
-        {
-          "color": "red",
-          "label": "Mexico"
-        },
-        {
-          "color": "blue",
-          "label": "Philippines"
-        },
-        {
-          "color": "green",
-          "label": "Canada"
-        },
-        {
-          "color": "yellow",
-          "label": "Dominican Republic"
-        }
-      ],
-      "correctColor": "blue",
-      "correctLabel": "Philippines",
-      "colorTrap": false
-    },
-    {
-      "id": "Q35",
-      "category": "GENERAL KNOWLEDGE",
-      "prompt": "What is the tallest building in the world as of recent record?",
-      "options": [
-        {
-          "color": "red",
-          "label": "Shanghai Tower"
-        },
-        {
-          "color": "blue",
-          "label": "Burj Khalifa"
-        },
-        {
-          "color": "green",
-          "label": "One World Trade Center"
-        },
-        {
-          "color": "yellow",
-          "label": "Petronas Towers"
-        }
-      ],
-      "correctColor": "blue",
-      "correctLabel": "Burj Khalifa",
-      "colorTrap": false
-    },
-    {
-      "id": "Q36",
-      "category": "POP CULTURE",
-      "prompt": "Which classic board game involves buying and trading properties like Boardwalk and Park Place?",
-      "options": [
-        {
-          "color": "red",
-          "label": "Clue"
-        },
-        {
-          "color": "blue",
-          "label": "Monopoly"
-        },
-        {
-          "color": "green",
-          "label": "Risk"
-        },
-        {
-          "color": "yellow",
-          "label": "Life"
-        }
-      ],
-      "correctColor": "blue",
-      "correctLabel": "Monopoly",
-      "colorTrap": false
-    },
-    {
-      "id": "Q37",
-      "category": "GEOGRAPHY",
-      "prompt": "What is the largest country in South America?",
-      "options": [
-        {
-          "color": "red",
-          "label": "Argentina"
-        },
-        {
-          "color": "blue",
-          "label": "Brazil"
-        },
-        {
-          "color": "green",
-          "label": "Peru"
-        },
-        {
-          "color": "yellow",
-          "label": "Colombia"
-        }
-      ],
-      "correctColor": "blue",
-      "correctLabel": "Brazil",
-      "colorTrap": false
-    },
-    {
-      "id": "Q38",
-      "category": "DISNEY CHARACTERS",
-      "prompt": "What is the name of the genie in \"Aladdin\"?",
-      "options": [
-        {
-          "color": "red",
-          "label": "Jafar"
-        },
-        {
-          "color": "blue",
-          "label": "Genie"
-        },
-        {
-          "color": "green",
-          "label": "Sultan"
-        },
-        {
-          "color": "yellow",
-          "label": "Iago"
-        }
-      ],
-      "correctColor": "blue",
-      "correctLabel": "Genie",
-      "colorTrap": false
-    },
-    {
-      "id": "Q39",
-      "category": "SCIENCE & NATURE",
-      "prompt": "What is the process by which plants lose water through their leaves called?",
-      "options": [
-        {
-          "color": "red",
-          "label": "Respiration"
-        },
-        {
-          "color": "blue",
-          "label": "Transpiration"
-        },
-        {
-          "color": "green",
-          "label": "Photosynthesis"
-        },
-        {
-          "color": "yellow",
-          "label": "Germination"
-        }
-      ],
-      "correctColor": "blue",
-      "correctLabel": "Transpiration",
-      "colorTrap": false
-    }
-  ],
-  "Lyka": [
-    {
-      "id": "Q40",
-      "category": "DISNEY CHARACTERS",
-      "prompt": "What is the name of Simba's best friend, a warthog, in \"The Lion King\"?",
-      "options": [
-        {
-          "color": "red",
-          "label": "Timon"
-        },
-        {
-          "color": "blue",
-          "label": "Pumbaa"
-        },
-        {
-          "color": "green",
-          "label": "Zazu"
-        },
-        {
-          "color": "yellow",
-          "label": "Rafiki"
-        }
-      ],
-      "correctColor": "blue",
-      "correctLabel": "Pumbaa",
-      "colorTrap": false
-    },
-    {
-      "id": "Q41",
-      "category": "GENERAL KNOWLEDGE",
-      "prompt": "How many sides does a hexagon have?",
-      "options": [
-        {
-          "color": "red",
-          "label": "5"
-        },
-        {
-          "color": "blue",
-          "label": "6"
-        },
-        {
-          "color": "green",
-          "label": "7"
-        },
-        {
-          "color": "yellow",
-          "label": "8"
-        }
-      ],
-      "correctColor": "blue",
-      "correctLabel": "6",
-      "colorTrap": false
-    },
-    {
-      "id": "Q42",
-      "category": "POP CULTURE",
-      "prompt": "Which artist is known as the \"King of Pop\"?",
-      "options": [
-        {
-          "color": "red",
-          "label": "Elvis Presley"
-        },
-        {
-          "color": "blue",
-          "label": "Prince"
-        },
-        {
-          "color": "green",
-          "label": "Michael Jackson"
-        },
-        {
-          "color": "yellow",
-          "label": "James Brown"
-        }
-      ],
-      "correctColor": "green",
-      "correctLabel": "Michael Jackson",
-      "colorTrap": false
-    },
-    {
-      "id": "Q43",
-      "category": "GEOGRAPHY",
-      "prompt": "**[COLOR TRAP]** What color is the sand on many of Florida's Gulf Coast beaches, famously fine and powdery?",
-      "options": [
-        {
-          "color": "red",
-          "label": "Tan"
-        },
-        {
-          "color": "blue",
-          "label": "Beige"
-        },
-        {
-          "color": "green",
-          "label": "Gold"
-        },
-        {
-          "color": "yellow",
-          "label": "White"
-        }
-      ],
-      "correctColor": "yellow",
-      "correctLabel": "White",
-      "colorTrap": true
-    },
-    {
-      "id": "Q44",
-      "category": "FOOD & CUISINE",
-      "prompt": "What fruit is the main ingredient in a traditional Filipino buko pie?",
-      "options": [
-        {
-          "color": "red",
-          "label": "Mango"
-        },
-        {
-          "color": "blue",
-          "label": "Young coconut"
-        },
-        {
-          "color": "green",
-          "label": "Pineapple"
-        },
-        {
-          "color": "yellow",
-          "label": "Banana"
-        }
-      ],
-      "correctColor": "blue",
-      "correctLabel": "Young coconut",
-      "colorTrap": false
-    },
-    {
-      "id": "Q45",
-      "category": "BRAIN TEASER",
-      "prompt": "What word begins with an \"e,\" ends with an \"e,\" but contains only one letter?",
-      "options": [
-        {
-          "color": "red",
-          "label": "Envelope"
-        },
-        {
-          "color": "blue",
-          "label": "Eye"
-        },
-        {
-          "color": "green",
-          "label": "Elephant"
-        },
-        {
-          "color": "yellow",
-          "label": "Eagle"
-        }
-      ],
-      "correctColor": "blue",
-      "correctLabel": "Eye",
-      "colorTrap": false
-    },
-    {
-      "id": "Q46",
-      "category": "DISNEY CHARACTERS",
-      "prompt": "In \"Frozen,\" what is the name of the living snowman?",
-      "options": [
-        {
-          "color": "red",
-          "label": "Sven"
-        },
-        {
-          "color": "blue",
-          "label": "Olaf"
-        },
-        {
-          "color": "green",
-          "label": "Kristoff"
-        },
-        {
-          "color": "yellow",
-          "label": "Marshmallow"
-        }
-      ],
-      "correctColor": "blue",
-      "correctLabel": "Olaf",
-      "colorTrap": false
-    },
-    {
-      "id": "Q47",
-      "category": "CULTURE",
-      "prompt": "What is the name of the Puerto Rican tradition of neighbors singing door to door during the Christmas season?",
-      "options": [
-        {
-          "color": "red",
-          "label": "Parranda"
-        },
-        {
-          "color": "blue",
-          "label": "Aguinaldo"
-        },
-        {
-          "color": "green",
-          "label": "Posada"
-        },
-        {
-          "color": "yellow",
-          "label": "Villancico"
-        }
-      ],
-      "correctColor": "red",
-      "correctLabel": "Parranda",
-      "colorTrap": false
-    },
-    {
-      "id": "Q48",
-      "category": "SCIENCE & NATURE",
-      "prompt": "What is the only bird that can fly backwards?",
-      "options": [
-        {
-          "color": "red",
-          "label": "Sparrow"
-        },
-        {
-          "color": "blue",
-          "label": "Hummingbird"
-        },
-        {
-          "color": "green",
-          "label": "Swallow"
-        },
-        {
-          "color": "yellow",
-          "label": "Falcon"
-        }
-      ],
-      "correctColor": "blue",
-      "correctLabel": "Hummingbird",
-      "colorTrap": false
-    },
-    {
-      "id": "Q49",
-      "category": "TEAM PERSONALIZED",
-      "prompt": "What system does Susie complain about most when trying to pull a simple paystub?",
-      "options": [
-        {
-          "color": "red",
-          "label": "QuickBooks"
-        },
-        {
-          "color": "blue",
-          "label": "ADP"
-        },
-        {
-          "color": "green",
-          "label": "Notion"
-        },
-        {
-          "color": "yellow",
-          "label": "Excel"
-        }
-      ],
-      "correctColor": "blue",
-      "correctLabel": "ADP",
-      "colorTrap": false
-    },
-    {
-      "id": "Q50",
-      "category": "GENERAL KNOWLEDGE",
-      "prompt": "What is the capital city of Canada?",
-      "options": [
-        {
-          "color": "red",
-          "label": "Toronto"
-        },
-        {
-          "color": "blue",
-          "label": "Vancouver"
-        },
-        {
-          "color": "green",
-          "label": "Ottawa"
-        },
-        {
-          "color": "yellow",
-          "label": "Montreal"
-        }
-      ],
-      "correctColor": "green",
-      "correctLabel": "Ottawa",
-      "colorTrap": false
-    },
-    {
-      "id": "Q51",
-      "category": "DISNEY CHARACTERS",
-      "prompt": "What is the name of the sea witch in \"The Little Mermaid\"?",
-      "options": [
-        {
-          "color": "red",
-          "label": "Morgana"
-        },
-        {
-          "color": "blue",
-          "label": "Ursula"
-        },
-        {
-          "color": "green",
-          "label": "Vanessa"
-        },
-        {
-          "color": "yellow",
-          "label": "Marina"
-        }
-      ],
-      "correctColor": "blue",
-      "correctLabel": "Ursula",
-      "colorTrap": false
-    },
-    {
-      "id": "Q52",
-      "category": "POP CULTURE",
-      "prompt": "What was the first social media platform to reach 1 billion users?",
-      "options": [
-        {
-          "color": "red",
-          "label": "Twitter"
-        },
-        {
-          "color": "blue",
-          "label": "Instagram"
-        },
-        {
-          "color": "green",
-          "label": "Facebook"
-        },
-        {
-          "color": "yellow",
-          "label": "YouTube"
-        }
-      ],
-      "correctColor": "green",
-      "correctLabel": "Facebook",
-      "colorTrap": false
-    }
-  ],
-  "Jenny": [
-    {
-      "id": "Q53",
-      "category": "DISNEY CHARACTERS",
-      "prompt": "What is the name of Pinocchio's conscience, depicted as a cricket?",
-      "options": [
-        {
-          "color": "red",
-          "label": "Figaro"
-        },
-        {
-          "color": "blue",
-          "label": "Jiminy Cricket"
-        },
-        {
-          "color": "green",
-          "label": "Geppetto"
-        },
-        {
-          "color": "yellow",
-          "label": "Honest John"
-        }
-      ],
-      "correctColor": "blue",
-      "correctLabel": "Jiminy Cricket",
-      "colorTrap": false
-    },
-    {
-      "id": "Q54",
-      "category": "GENERAL KNOWLEDGE",
-      "prompt": "What is the freezing point of water in Celsius?",
-      "options": [
-        {
-          "color": "red",
-          "label": "32"
-        },
-        {
-          "color": "blue",
-          "label": "0"
-        },
-        {
-          "color": "green",
-          "label": "100"
-        },
-        {
-          "color": "yellow",
-          "label": "-1"
-        }
-      ],
-      "correctColor": "blue",
-      "correctLabel": "0",
-      "colorTrap": false
-    },
-    {
-      "id": "Q55",
-      "category": "GEOGRAPHY",
-      "prompt": "What is the largest desert in the world, counting polar deserts?",
-      "options": [
-        {
-          "color": "red",
-          "label": "Sahara"
-        },
-        {
-          "color": "blue",
-          "label": "Gobi"
-        },
-        {
-          "color": "green",
-          "label": "Antarctic Desert"
-        },
-        {
-          "color": "yellow",
-          "label": "Arabian Desert"
-        }
-      ],
-      "correctColor": "green",
-      "correctLabel": "Antarctic Desert",
-      "colorTrap": false
-    },
-    {
-      "id": "Q56",
-      "category": "FOOD & CUISINE",
-      "prompt": "**[COLOR TRAP]** What color is a plantain's skin when it is ripe enough for sweet maduros?",
-      "options": [
-        {
-          "color": "red",
-          "label": "Green"
-        },
-        {
-          "color": "blue",
-          "label": "Yellow"
-        },
-        {
-          "color": "green",
-          "label": "Brown"
-        },
-        {
-          "color": "yellow",
-          "label": "Black"
-        }
-      ],
-      "correctColor": "yellow",
-      "correctLabel": "Black",
-      "colorTrap": true
-    },
-    {
       "id": "Q57",
-      "category": "BRAIN TEASER",
-      "prompt": "What can fill a room but takes up no space?",
+      "category": "PHILIPPINES",
+      "prompt": "Bibingka, a Simbang Gabi favorite, is a rice cake traditionally cooked in what?",
       "options": [
         {
           "color": "red",
-          "label": "Smoke"
+          "label": "A clay pot lined with banana leaves"
         },
         {
           "color": "blue",
-          "label": "Light"
+          "label": "A cast iron skillet"
         },
         {
           "color": "green",
-          "label": "Sound"
+          "label": "A bamboo steamer"
         },
         {
           "color": "yellow",
-          "label": "Air"
+          "label": "A deep fryer"
         }
       ],
-      "correctColor": "blue",
-      "correctLabel": "Light",
+      "correctColor": "red",
+      "correctLabel": "A clay pot lined with banana leaves",
       "colorTrap": false
     },
     {
       "id": "Q58",
-      "category": "DISNEY CHARACTERS",
-      "prompt": "In \"Mulan,\" what is the name of Mulan's small dragon companion?",
+      "category": "PUERTO RICO",
+      "prompt": "Which tropical ingredient gives Puerto Rico's holiday drink coquito its name and flavor?",
       "options": [
         {
           "color": "red",
-          "label": "Mushu"
+          "label": "Pineapple"
         },
         {
           "color": "blue",
-          "label": "Cri-Kee"
+          "label": "Coconut"
         },
         {
           "color": "green",
-          "label": "Khan"
+          "label": "Mango"
         },
         {
           "color": "yellow",
-          "label": "Shan Yu"
+          "label": "Guava"
         }
       ],
-      "correctColor": "red",
-      "correctLabel": "Mushu",
+      "correctColor": "blue",
+      "correctLabel": "Coconut",
       "colorTrap": false
     },
     {
       "id": "Q59",
-      "category": "CULTURE",
-      "prompt": "What is the term for the traditional Filipino practice of neighbors helping move an entire house together?",
+      "category": "HOLIDAY FOOD",
+      "prompt": "Which sweet bread, studded with dried fruit and dusted with powdered sugar, is a German Christmas market classic?",
       "options": [
         {
           "color": "red",
-          "label": "Bayanihan"
+          "label": "Pretzel"
         },
         {
           "color": "blue",
-          "label": "Kapwa"
+          "label": "Strudel"
         },
         {
           "color": "green",
-          "label": "Damayan"
+          "label": "Pumpernickel"
         },
         {
           "color": "yellow",
-          "label": "Pakikisama"
+          "label": "Stollen"
         }
       ],
-      "correctColor": "red",
-      "correctLabel": "Bayanihan",
+      "correctColor": "yellow",
+      "correctLabel": "Stollen",
       "colorTrap": false
     },
     {
       "id": "Q60",
-      "category": "GENERAL KNOWLEDGE",
-      "prompt": "Which country has the most natural lakes in the world?",
+      "category": "CHRISTMAS MOVIES & CARTOONS",
+      "prompt": "Which actor plays Clark Griswold in \"National Lampoon's Christmas Vacation\"?",
       "options": [
         {
           "color": "red",
-          "label": "United States"
+          "label": "Chevy Chase"
         },
         {
           "color": "blue",
-          "label": "Russia"
+          "label": "Steve Martin"
         },
         {
           "color": "green",
-          "label": "Canada"
+          "label": "Dan Aykroyd"
         },
         {
           "color": "yellow",
-          "label": "Finland"
+          "label": "John Candy"
         }
       ],
-      "correctColor": "green",
-      "correctLabel": "Canada",
+      "correctColor": "red",
+      "correctLabel": "Chevy Chase",
       "colorTrap": false
     },
     {
       "id": "Q61",
       "category": "TEAM PERSONALIZED",
-      "prompt": "What is the name of Susie's Shorkie Poo, whose breed stumped the team on game night?",
+      "prompt": "If Susie mailed a holiday card to every teammate, which three places would the cards travel to?",
       "options": [
         {
           "color": "red",
-          "label": "Morticia"
+          "label": "Texas, Cuba, and Japan"
         },
         {
           "color": "blue",
-          "label": "Roo"
+          "label": "California, Mexico, and Spain"
         },
         {
           "color": "green",
-          "label": "Rex"
+          "label": "Florida, Puerto Rico, and the Philippines"
         },
         {
           "color": "yellow",
-          "label": "Bear"
+          "label": "Georgia, Jamaica, and Thailand"
         }
       ],
-      "correctColor": "blue",
-      "correctLabel": "Roo",
+      "correctColor": "green",
+      "correctLabel": "Florida, Puerto Rico, and the Philippines",
       "colorTrap": false
     },
     {
       "id": "Q62",
-      "category": "POP CULTURE",
-      "prompt": "Which classic handheld game system, released in 1989, introduced the world to Tetris on the go?",
+      "category": "CHRISTMAS MUSIC",
+      "prompt": "Which group recorded \"Last Christmas\" in 1984?",
       "options": [
         {
           "color": "red",
-          "label": "Sega Game Gear"
+          "label": "Duran Duran"
         },
         {
           "color": "blue",
-          "label": "Game Boy"
+          "label": "Wham!"
         },
         {
           "color": "green",
-          "label": "Atari Lynx"
+          "label": "Culture Club"
         },
         {
           "color": "yellow",
-          "label": "TurboExpress"
+          "label": "Spandau Ballet"
         }
       ],
       "correctColor": "blue",
-      "correctLabel": "Game Boy",
+      "correctLabel": "Wham!",
       "colorTrap": false
     },
     {
       "id": "Q63",
-      "category": "DISNEY CHARACTERS",
-      "prompt": "What is the name of the evil stepmother in \"Cinderella\"?",
+      "category": "UNITED STATES",
+      "prompt": "Who put up the very first Christmas tree at Rockefeller Center in 1931?",
       "options": [
         {
           "color": "red",
-          "label": "Lady Tremaine"
+          "label": "The mayor of New York"
         },
         {
           "color": "blue",
-          "label": "Madame Medusa"
+          "label": "Macy's employees"
         },
         {
           "color": "green",
-          "label": "Yzma"
+          "label": "Construction workers"
         },
         {
           "color": "yellow",
-          "label": "Mother Gothel"
+          "label": "Santa Claus actors"
         }
       ],
-      "correctColor": "red",
-      "correctLabel": "Lady Tremaine",
+      "correctColor": "green",
+      "correctLabel": "Construction workers",
       "colorTrap": false
     },
     {
       "id": "Q64",
-      "category": "SCIENCE & NATURE",
-      "prompt": "What is the hardest working muscle in the human body, beating roughly 100,000 times a day?",
+      "category": "WINTER & NATURE",
+      "prompt": "Which of these animals actually lives near the North Pole?",
       "options": [
         {
           "color": "red",
-          "label": "Diaphragm"
+          "label": "Emperor penguin"
         },
         {
           "color": "blue",
-          "label": "Heart"
+          "label": "Leopard seal"
         },
         {
           "color": "green",
-          "label": "Jaw muscle"
+          "label": "Weddell seal"
         },
         {
           "color": "yellow",
-          "label": "Bicep"
+          "label": "Polar bear"
         }
       ],
-      "correctColor": "blue",
-      "correctLabel": "Heart",
+      "correctColor": "yellow",
+      "correctLabel": "Polar bear",
       "colorTrap": false
     },
     {
       "id": "Q65",
-      "category": "GEOGRAPHY",
-      "prompt": "What is the name of the mountain range running through much of Puerto Rico's interior?",
+      "category": "PHILIPPINES",
+      "prompt": "What do Filipinos call godparents, who traditionally give kids Christmas gifts?",
       "options": [
         {
           "color": "red",
-          "label": "Cordillera Central"
+          "label": "Lolo and lola"
         },
         {
           "color": "blue",
-          "label": "Sierra Maestra"
+          "label": "Ninong and ninang"
         },
         {
           "color": "green",
-          "label": "Sierra Madre"
+          "label": "Tito and tita"
         },
         {
           "color": "yellow",
-          "label": "Cordillera Oriental"
+          "label": "Kuya and ate"
         }
       ],
-      "correctColor": "red",
-      "correctLabel": "Cordillera Central",
+      "correctColor": "blue",
+      "correctLabel": "Ninong and ninang",
       "colorTrap": false
     }
   ]
@@ -1814,138 +1814,138 @@ export const RESERVE_QUESTIONS: Record<PlayerName, GameQuestion[]> = {
   "Stephanny": [
     {
       "id": "R66",
-      "category": "GENERAL KNOWLEDGE",
-      "prompt": "What is the largest internal organ in the human body?",
+      "category": "CHRISTMAS MOVIES & CARTOONS",
+      "prompt": "Which 1974 Rankin/Bass special features the feuding brothers Snow Miser and Heat Miser?",
       "options": [
         {
           "color": "red",
-          "label": "Skin"
+          "label": "Frosty's Winter Wonderland"
         },
         {
           "color": "blue",
-          "label": "Liver"
+          "label": "The Year Without a Santa Claus"
         },
         {
           "color": "green",
-          "label": "Lungs"
+          "label": "Santa Claus Is Comin' to Town"
         },
         {
           "color": "yellow",
-          "label": "Brain"
+          "label": "The Little Drummer Boy"
         }
       ],
       "correctColor": "blue",
-      "correctLabel": "Liver",
+      "correctLabel": "The Year Without a Santa Claus",
       "colorTrap": false
     },
     {
       "id": "R67",
-      "category": "DISNEY CHARACTERS",
-      "prompt": "What is the name of Rapunzel's chameleon companion in \"Tangled\"?",
+      "category": "PHILIPPINES",
+      "prompt": "What is the Filipino feast held on New Year's Eve called?",
       "options": [
         {
           "color": "red",
-          "label": "Flounder"
+          "label": "Noche Buena"
         },
         {
           "color": "blue",
-          "label": "Pascal"
+          "label": "Merienda"
         },
         {
           "color": "green",
-          "label": "Mushu"
+          "label": "Media Noche"
         },
         {
           "color": "yellow",
-          "label": "Iago"
+          "label": "Almusal"
         }
       ],
-      "correctColor": "blue",
-      "correctLabel": "Pascal",
+      "correctColor": "green",
+      "correctLabel": "Media Noche",
       "colorTrap": false
     },
     {
       "id": "R68",
-      "category": "POP CULTURE",
-      "prompt": "What was the first video game to sell over 100 million copies?",
+      "category": "PUERTO RICO",
+      "prompt": "Which jiggly Puerto Rican holiday dessert is made from coconut milk, sugar, and cornstarch and topped with cinnamon?",
       "options": [
         {
           "color": "red",
-          "label": "Minecraft"
+          "label": "Tembleque"
         },
         {
           "color": "blue",
-          "label": "Tetris"
+          "label": "Flan"
         },
         {
           "color": "green",
-          "label": "Grand Theft Auto V"
+          "label": "Tres leches"
         },
         {
           "color": "yellow",
-          "label": "Wii Sports"
+          "label": "Pastelillo"
         }
       ],
-      "correctColor": "blue",
-      "correctLabel": "Tetris",
+      "correctColor": "red",
+      "correctLabel": "Tembleque",
       "colorTrap": false
     },
     {
       "id": "R69",
-      "category": "GEOGRAPHY",
-      "prompt": "What is the smallest continent by land area?",
+      "category": "UNITED STATES",
+      "prompt": "Which president lit the first National Christmas Tree near the White House in 1923?",
       "options": [
         {
           "color": "red",
-          "label": "Europe"
+          "label": "Herbert Hoover"
         },
         {
           "color": "blue",
-          "label": "Antarctica"
+          "label": "Warren Harding"
         },
         {
           "color": "green",
-          "label": "Australia"
+          "label": "Theodore Roosevelt"
         },
         {
           "color": "yellow",
-          "label": "South America"
+          "label": "Calvin Coolidge"
         }
       ],
-      "correctColor": "green",
-      "correctLabel": "Australia",
+      "correctColor": "yellow",
+      "correctLabel": "Calvin Coolidge",
       "colorTrap": false
     },
     {
       "id": "R70",
-      "category": "BRAIN TEASER",
-      "prompt": "What is full of holes but still holds water?",
+      "category": "HOLIDAY FOOD",
+      "prompt": "Which vegetable is the main ingredient in latkes, the fried pancakes traditionally eaten at Hanukkah?",
       "options": [
         {
           "color": "red",
-          "label": "A net"
+          "label": "Apples"
         },
         {
           "color": "blue",
-          "label": "A sponge"
+          "label": "Potatoes"
         },
         {
           "color": "green",
-          "label": "A bucket"
+          "label": "Rice"
         },
         {
           "color": "yellow",
-          "label": "A sieve"
+          "label": "Beans"
         }
       ],
       "correctColor": "blue",
-      "correctLabel": "A sponge",
+      "correctLabel": "Potatoes",
       "colorTrap": false
     },
     {
       "id": "R91",
       "category": "COLOR TRAP",
-      "prompt": "What color are Mickey Mouse's classic shorts?",
+      "prompt": "What color is Santa Claus's suit?",
       "options": [
         {
           "color": "red",
@@ -1953,18 +1953,18 @@ export const RESERVE_QUESTIONS: Record<PlayerName, GameQuestion[]> = {
         },
         {
           "color": "blue",
-          "label": "Yellow"
-        },
-        {
-          "color": "green",
           "label": "Red"
         },
         {
+          "color": "green",
+          "label": "White"
+        },
+        {
           "color": "yellow",
-          "label": "Blue"
+          "label": "Green"
         }
       ],
-      "correctColor": "green",
+      "correctColor": "blue",
       "correctLabel": "Red",
       "colorTrap": true
     }
@@ -1972,146 +1972,304 @@ export const RESERVE_QUESTIONS: Record<PlayerName, GameQuestion[]> = {
   "Giann": [
     {
       "id": "R71",
-      "category": "FOOD & CUISINE",
-      "prompt": "What Filipino street food consists of marinated, grilled meat on a skewer?",
+      "category": "CHRISTMAS MUSIC",
+      "prompt": "The melody of \"Carol of the Bells\" is based on a folk chant from which country?",
       "options": [
         {
           "color": "red",
-          "label": "Lumpia"
+          "label": "Poland"
         },
         {
           "color": "blue",
-          "label": "Isaw"
+          "label": "Russia"
         },
         {
           "color": "green",
-          "label": "Inasal"
+          "label": "Ukraine"
         },
         {
           "color": "yellow",
-          "label": "Barbecue stick"
+          "label": "Czech Republic"
         }
       ],
-      "correctColor": "yellow",
-      "correctLabel": "Barbecue stick",
+      "correctColor": "green",
+      "correctLabel": "Ukraine",
       "colorTrap": false
     },
     {
       "id": "R72",
-      "category": "SCIENCE & NATURE",
-      "prompt": "What is the name for an animal that eats both plants and meat?",
+      "category": "WINTER & NATURE",
+      "prompt": "What are the showy red parts of a poinsettia, which look like petals but are really modified leaves, called?",
       "options": [
         {
           "color": "red",
-          "label": "Herbivore"
+          "label": "Bracts"
         },
         {
           "color": "blue",
-          "label": "Carnivore"
+          "label": "Petals"
         },
         {
           "color": "green",
-          "label": "Omnivore"
+          "label": "Stamens"
         },
         {
           "color": "yellow",
-          "label": "Insectivore"
+          "label": "Thorns"
         }
       ],
-      "correctColor": "green",
-      "correctLabel": "Omnivore",
+      "correctColor": "red",
+      "correctLabel": "Bracts",
       "colorTrap": false
     },
     {
       "id": "R73",
-      "category": "DISNEY CHARACTERS",
-      "prompt": "What is the name of the magic carpet in \"Aladdin\"?",
+      "category": "CHRISTMAS MOVIES & CARTOONS",
+      "prompt": "In \"Die Hard,\" the Christmas party takes place in which Los Angeles skyscraper?",
       "options": [
         {
           "color": "red",
-          "label": "Rajah"
+          "label": "Wayne Tower"
         },
         {
           "color": "blue",
-          "label": "Carpet"
+          "label": "Nakatomi Plaza"
         },
         {
           "color": "green",
-          "label": "Abu"
+          "label": "Stark Tower"
         },
         {
           "color": "yellow",
-          "label": "It has no name, just \"Magic Carpet\""
+          "label": "The Daily Planet Building"
         }
       ],
-      "correctColor": "yellow",
-      "correctLabel": "It has no name, just \"Magic Carpet\"",
+      "correctColor": "blue",
+      "correctLabel": "Nakatomi Plaza",
       "colorTrap": false
     },
     {
       "id": "R74",
-      "category": "CULTURE",
-      "prompt": "The Puerto Rican coqui, famous for its nighttime call, is what kind of creature?",
+      "category": "PHILIPPINES",
+      "prompt": "What is the Filipino reenactment of Mary and Joseph searching for a place to stay called?",
       "options": [
         {
           "color": "red",
-          "label": "A bird"
+          "label": "Moriones"
         },
         {
           "color": "blue",
-          "label": "A frog"
+          "label": "Ati-Atihan"
         },
         {
           "color": "green",
-          "label": "A lizard"
+          "label": "Flores de Mayo"
         },
         {
           "color": "yellow",
-          "label": "A cricket"
+          "label": "Panunuluyan"
         }
       ],
-      "correctColor": "blue",
-      "correctLabel": "A frog",
+      "correctColor": "yellow",
+      "correctLabel": "Panunuluyan",
       "colorTrap": false
     },
     {
       "id": "R75",
-      "category": "GENERAL KNOWLEDGE",
-      "prompt": "What is the most commonly spoken language in the world, counting first and second language speakers combined?",
+      "category": "PUERTO RICO",
+      "prompt": "Which Puerto Rican fried, finger shaped fritters are made from cornmeal?",
       "options": [
         {
           "color": "red",
-          "label": "Mandarin"
+          "label": "Alcapurrias"
         },
         {
           "color": "blue",
-          "label": "English"
+          "label": "Sorullos"
         },
         {
           "color": "green",
-          "label": "Spanish"
+          "label": "Bacalaítos"
         },
         {
           "color": "yellow",
-          "label": "Hindi"
+          "label": "Tostones"
         }
       ],
       "correctColor": "blue",
-      "correctLabel": "English",
+      "correctLabel": "Sorullos",
       "colorTrap": false
     },
     {
       "id": "R92",
       "category": "COLOR TRAP",
-      "prompt": "What color is Elsa's iconic gown in \"Frozen,\" best described?",
+      "prompt": "What color is the Grinch in the classic 1966 TV special?",
       "options": [
         {
           "color": "red",
-          "label": "Ice blue"
+          "label": "Brown"
         },
         {
           "color": "blue",
-          "label": "Purple"
+          "label": "Yellow"
+        },
+        {
+          "color": "green",
+          "label": "Blue"
+        },
+        {
+          "color": "yellow",
+          "label": "Green"
+        }
+      ],
+      "correctColor": "yellow",
+      "correctLabel": "Green",
+      "colorTrap": true
+    }
+  ],
+  "Francisco": [
+    {
+      "id": "R76",
+      "category": "HOLIDAY FOOD",
+      "prompt": "Which British Christmas dessert is traditionally topped with holly and set aflame with brandy?",
+      "options": [
+        {
+          "color": "red",
+          "label": "Christmas pudding"
+        },
+        {
+          "color": "blue",
+          "label": "Trifle"
+        },
+        {
+          "color": "green",
+          "label": "Shortbread"
+        },
+        {
+          "color": "yellow",
+          "label": "Scone"
+        }
+      ],
+      "correctColor": "red",
+      "correctLabel": "Christmas pudding",
+      "colorTrap": false
+    },
+    {
+      "id": "R77",
+      "category": "CHRISTMAS MOVIES & CARTOONS",
+      "prompt": "In \"A Christmas Story,\" what gift does Ralphie badly want?",
+      "options": [
+        {
+          "color": "red",
+          "label": "A bicycle"
+        },
+        {
+          "color": "blue",
+          "label": "A football"
+        },
+        {
+          "color": "green",
+          "label": "A Red Ryder BB gun"
+        },
+        {
+          "color": "yellow",
+          "label": "A baseball bat"
+        }
+      ],
+      "correctColor": "green",
+      "correctLabel": "A Red Ryder BB gun",
+      "colorTrap": false
+    },
+    {
+      "id": "R78",
+      "category": "PHILIPPINES",
+      "prompt": "Which Pampanga city is called the Christmas Capital of the Philippines for its Giant Lantern Festival?",
+      "options": [
+        {
+          "color": "red",
+          "label": "Cebu City"
+        },
+        {
+          "color": "blue",
+          "label": "Davao City"
+        },
+        {
+          "color": "green",
+          "label": "Baguio"
+        },
+        {
+          "color": "yellow",
+          "label": "San Fernando"
+        }
+      ],
+      "correctColor": "yellow",
+      "correctLabel": "San Fernando",
+      "colorTrap": false
+    },
+    {
+      "id": "R79",
+      "category": "UNITED STATES",
+      "prompt": "Which poem from 1823 helped popularize Santa's eight reindeer?",
+      "options": [
+        {
+          "color": "red",
+          "label": "The Raven"
+        },
+        {
+          "color": "blue",
+          "label": "A Christmas Carol"
+        },
+        {
+          "color": "green",
+          "label": "A Visit from St. Nicholas"
+        },
+        {
+          "color": "yellow",
+          "label": "The Gift of the Magi"
+        }
+      ],
+      "correctColor": "green",
+      "correctLabel": "A Visit from St. Nicholas",
+      "colorTrap": false
+    },
+    {
+      "id": "R80",
+      "category": "CHRISTMAS MUSIC",
+      "prompt": "Which singer introduced \"It's the Most Wonderful Time of the Year\" in 1963?",
+      "options": [
+        {
+          "color": "red",
+          "label": "Andy Williams"
+        },
+        {
+          "color": "blue",
+          "label": "Bing Crosby"
+        },
+        {
+          "color": "green",
+          "label": "Perry Como"
+        },
+        {
+          "color": "yellow",
+          "label": "Dean Martin"
+        }
+      ],
+      "correctColor": "red",
+      "correctLabel": "Andy Williams",
+      "colorTrap": false
+    },
+    {
+      "id": "R93",
+      "category": "COLOR TRAP",
+      "prompt": "What color appears in the title of Elvis Presley's holiday hit about a Christmas without you?",
+      "options": [
+        {
+          "color": "red",
+          "label": "Blue"
+        },
+        {
+          "color": "blue",
+          "label": "Green"
         },
         {
           "color": "green",
@@ -2123,153 +2281,153 @@ export const RESERVE_QUESTIONS: Record<PlayerName, GameQuestion[]> = {
         }
       ],
       "correctColor": "red",
-      "correctLabel": "Ice blue",
+      "correctLabel": "Blue",
       "colorTrap": true
     }
   ],
-  "Francisco": [
+  "Lyka": [
     {
-      "id": "R76",
-      "category": "POP CULTURE",
-      "prompt": "What was the first feature film to win the Academy Award for Best Picture?",
+      "id": "R81",
+      "category": "CHRISTMAS MOVIES & CARTOONS",
+      "prompt": "Which actor plays Scrooge in \"The Muppet Christmas Carol\"?",
       "options": [
         {
           "color": "red",
-          "label": "Gone with the Wind"
+          "label": "Patrick Stewart"
         },
         {
           "color": "blue",
-          "label": "Wings"
+          "label": "Michael Caine"
         },
         {
           "color": "green",
-          "label": "Casablanca"
+          "label": "Jim Carrey"
         },
         {
           "color": "yellow",
-          "label": "It Happened One Night"
+          "label": "Alastair Sim"
         }
       ],
       "correctColor": "blue",
-      "correctLabel": "Wings",
+      "correctLabel": "Michael Caine",
       "colorTrap": false
     },
     {
-      "id": "R77",
-      "category": "DISNEY CHARACTERS",
-      "prompt": "What is the name of the clownfish searching for his son in \"Finding Nemo\"?",
+      "id": "R82",
+      "category": "WINTER & NATURE",
+      "prompt": "Under which plant is it a Christmas tradition to share a kiss?",
       "options": [
         {
           "color": "red",
-          "label": "Dory"
+          "label": "Holly"
         },
         {
           "color": "blue",
-          "label": "Marlin"
+          "label": "Ivy"
         },
         {
           "color": "green",
-          "label": "Gill"
+          "label": "Poinsettia"
         },
         {
           "color": "yellow",
-          "label": "Crush"
+          "label": "Mistletoe"
         }
       ],
-      "correctColor": "blue",
-      "correctLabel": "Marlin",
+      "correctColor": "yellow",
+      "correctLabel": "Mistletoe",
       "colorTrap": false
     },
     {
-      "id": "R78",
-      "category": "GEOGRAPHY",
-      "prompt": "What is the predominantly Muslim region of the Philippines, located in Mindanao?",
+      "id": "R83",
+      "category": "TEAM PERSONALIZED",
+      "prompt": "Roo, Susie's Shorkie Poo, shares a name with a baby kangaroo from which classic story?",
       "options": [
         {
           "color": "red",
-          "label": "Visayas"
+          "label": "Peter Pan"
         },
         {
           "color": "blue",
-          "label": "Bicol"
+          "label": "The Jungle Book"
         },
         {
           "color": "green",
-          "label": "Bangsamoro"
+          "label": "Winnie the Pooh"
         },
         {
           "color": "yellow",
-          "label": "Cordillera"
+          "label": "Madagascar"
         }
       ],
       "correctColor": "green",
-      "correctLabel": "Bangsamoro",
+      "correctLabel": "Winnie the Pooh",
       "colorTrap": false
     },
     {
-      "id": "R79",
-      "category": "BRAIN TEASER",
-      "prompt": "What has keys but no locks, space but no room, and you can enter but never go inside?",
+      "id": "R84",
+      "category": "UNITED STATES",
+      "prompt": "Which department store's Thanksgiving Day Parade ends with Santa Claus's float?",
       "options": [
         {
           "color": "red",
-          "label": "A house"
+          "label": "Gimbels"
         },
         {
           "color": "blue",
-          "label": "A keyboard"
+          "label": "Macy's"
         },
         {
           "color": "green",
-          "label": "A piano"
+          "label": "Sears"
         },
         {
           "color": "yellow",
-          "label": "A safe"
+          "label": "Walmart"
         }
       ],
       "correctColor": "blue",
-      "correctLabel": "A keyboard",
+      "correctLabel": "Macy's",
       "colorTrap": false
     },
     {
-      "id": "R80",
-      "category": "FOOD & CUISINE",
-      "prompt": "What classic Florida dessert is made with graham cracker crust, condensed milk, and key lime juice?",
+      "id": "R85",
+      "category": "CHRISTMAS MUSIC",
+      "prompt": "Which singer purred the 1953 holiday classic \"Santa Baby\"?",
       "options": [
         {
           "color": "red",
-          "label": "Key lime pie"
+          "label": "Ella Fitzgerald"
         },
         {
           "color": "blue",
-          "label": "Conch fritters"
+          "label": "Lena Horne"
         },
         {
           "color": "green",
-          "label": "Flan"
+          "label": "Peggy Lee"
         },
         {
           "color": "yellow",
-          "label": "Cuban pastelito"
+          "label": "Eartha Kitt"
         }
       ],
-      "correctColor": "red",
-      "correctLabel": "Key lime pie",
+      "correctColor": "yellow",
+      "correctLabel": "Eartha Kitt",
       "colorTrap": false
     },
     {
-      "id": "R93",
+      "id": "R94",
       "category": "COLOR TRAP",
-      "prompt": "What color is Shrek's skin?",
+      "prompt": "What color is a classic New York City taxi?",
       "options": [
         {
           "color": "red",
-          "label": "Purple"
+          "label": "White"
         },
         {
           "color": "blue",
-          "label": "Green"
+          "label": "Black"
         },
         {
           "color": "green",
@@ -2277,327 +2435,169 @@ export const RESERVE_QUESTIONS: Record<PlayerName, GameQuestion[]> = {
         },
         {
           "color": "yellow",
-          "label": "Blue"
-        }
-      ],
-      "correctColor": "blue",
-      "correctLabel": "Green",
-      "colorTrap": true
-    }
-  ],
-  "Lyka": [
-    {
-      "id": "R81",
-      "category": "SCIENCE & NATURE",
-      "prompt": "What force keeps planets in orbit around the sun?",
-      "options": [
-        {
-          "color": "red",
-          "label": "Magnetism"
-        },
-        {
-          "color": "blue",
-          "label": "Gravity"
-        },
-        {
-          "color": "green",
-          "label": "Friction"
-        },
-        {
-          "color": "yellow",
-          "label": "Momentum"
-        }
-      ],
-      "correctColor": "blue",
-      "correctLabel": "Gravity",
-      "colorTrap": false
-    },
-    {
-      "id": "R82",
-      "category": "DISNEY CHARACTERS",
-      "prompt": "What is the name of Woody's rival turned friend space ranger toy in \"Toy Story\"?",
-      "options": [
-        {
-          "color": "red",
-          "label": "Rex"
-        },
-        {
-          "color": "blue",
-          "label": "Buzz Lightyear"
-        },
-        {
-          "color": "green",
-          "label": "Mr. Potato Head"
-        },
-        {
-          "color": "yellow",
-          "label": "Hamm"
-        }
-      ],
-      "correctColor": "blue",
-      "correctLabel": "Buzz Lightyear",
-      "colorTrap": false
-    },
-    {
-      "id": "R83",
-      "category": "TEAM PERSONALIZED",
-      "prompt": "What game show format did Susie's accounting team famously bomb every single question in, on trivia night?",
-      "options": [
-        {
-          "color": "red",
-          "label": "Family Feud style"
-        },
-        {
-          "color": "blue",
-          "label": "Wheel of Fortune style"
-        },
-        {
-          "color": "green",
-          "label": "Jeopardy style"
-        },
-        {
-          "color": "yellow",
-          "label": "Trivial Pursuit style"
+          "label": "Orange"
         }
       ],
       "correctColor": "green",
-      "correctLabel": "Jeopardy style",
-      "colorTrap": false
-    },
-    {
-      "id": "R84",
-      "category": "GENERAL KNOWLEDGE",
-      "prompt": "What is the term for a word that reads the same forwards and backwards?",
-      "options": [
-        {
-          "color": "red",
-          "label": "Anagram"
-        },
-        {
-          "color": "blue",
-          "label": "Palindrome"
-        },
-        {
-          "color": "green",
-          "label": "Acronym"
-        },
-        {
-          "color": "yellow",
-          "label": "Homophone"
-        }
-      ],
-      "correctColor": "blue",
-      "correctLabel": "Palindrome",
-      "colorTrap": false
-    },
-    {
-      "id": "R85",
-      "category": "POP CULTURE",
-      "prompt": "What was the first Disney animated feature film ever released, in 1937?",
-      "options": [
-        {
-          "color": "red",
-          "label": "Pinocchio"
-        },
-        {
-          "color": "blue",
-          "label": "Snow White and the Seven Dwarfs"
-        },
-        {
-          "color": "green",
-          "label": "Fantasia"
-        },
-        {
-          "color": "yellow",
-          "label": "Bambi"
-        }
-      ],
-      "correctColor": "blue",
-      "correctLabel": "Snow White and the Seven Dwarfs",
-      "colorTrap": false
-    },
-    {
-      "id": "R94",
-      "category": "COLOR TRAP",
-      "prompt": "The ruby slippers in \"The Wizard of Oz\" are best described as what color?",
-      "options": [
-        {
-          "color": "red",
-          "label": "Pink"
-        },
-        {
-          "color": "blue",
-          "label": "Silver"
-        },
-        {
-          "color": "green",
-          "label": "Gold"
-        },
-        {
-          "color": "yellow",
-          "label": "Ruby red"
-        }
-      ],
-      "correctColor": "yellow",
-      "correctLabel": "Ruby red",
+      "correctLabel": "Yellow",
       "colorTrap": true
     }
   ],
   "Jenny": [
     {
       "id": "R86",
-      "category": "DISNEY CHARACTERS",
-      "prompt": "Who is Ariel's human love interest in \"The Little Mermaid\"?",
+      "category": "PHILIPPINES",
+      "prompt": "What is the Spanish name, meaning \"Mass of the Rooster,\" for Simbang Gabi's dawn mass?",
       "options": [
         {
           "color": "red",
-          "label": "Prince Charming"
+          "label": "Misa de Gallo"
         },
         {
           "color": "blue",
-          "label": "Prince Eric"
+          "label": "Misa Negra"
         },
         {
           "color": "green",
-          "label": "Prince Philip"
+          "label": "Misa de Oro"
         },
         {
           "color": "yellow",
-          "label": "Prince Adam"
+          "label": "Misa de Gracia"
         }
       ],
-      "correctColor": "blue",
-      "correctLabel": "Prince Eric",
+      "correctColor": "red",
+      "correctLabel": "Misa de Gallo",
       "colorTrap": false
     },
     {
       "id": "R87",
-      "category": "GENERAL KNOWLEDGE",
-      "prompt": "What is the capital of Puerto Rico?",
+      "category": "CHRISTMAS MOVIES & CARTOONS",
+      "prompt": "Who directed the classic 1966 TV special \"How the Grinch Stole Christmas!\"?",
       "options": [
         {
           "color": "red",
-          "label": "Ponce"
+          "label": "Walt Disney"
         },
         {
           "color": "blue",
-          "label": "San Juan"
+          "label": "Chuck Jones"
         },
         {
           "color": "green",
-          "label": "Bayamón"
+          "label": "Jim Henson"
         },
         {
           "color": "yellow",
-          "label": "Caguas"
+          "label": "Tim Burton"
         }
       ],
       "correctColor": "blue",
-      "correctLabel": "San Juan",
+      "correctLabel": "Chuck Jones",
       "colorTrap": false
     },
     {
       "id": "R88",
-      "category": "POP CULTURE",
-      "prompt": "What was the first fully computer animated film to earn a Best Picture Oscar nomination?",
+      "category": "HOLIDAY FOOD",
+      "prompt": "In Dickens's \"A Christmas Carol,\" what does a changed Scrooge send to the Cratchit family on Christmas morning?",
       "options": [
         {
           "color": "red",
-          "label": "Up"
+          "label": "A goose"
         },
         {
           "color": "blue",
-          "label": "Toy Story 3"
+          "label": "A ham"
         },
         {
           "color": "green",
-          "label": "Shrek"
+          "label": "A prize turkey"
         },
         {
           "color": "yellow",
-          "label": "Wall-E"
+          "label": "A plum pudding"
         }
       ],
-      "correctColor": "red",
-      "correctLabel": "Up",
+      "correctColor": "green",
+      "correctLabel": "A prize turkey",
       "colorTrap": false
     },
     {
       "id": "R89",
-      "category": "SCIENCE & NATURE",
-      "prompt": "Roughly how many taste buds does the average human tongue have?",
+      "category": "PUERTO RICO",
+      "prompt": "On Three Kings Eve, Puerto Rican children leave grass or hay under their beds for which animals?",
       "options": [
         {
           "color": "red",
-          "label": "200"
+          "label": "Reindeer"
         },
         {
           "color": "blue",
-          "label": "2,000"
+          "label": "Horses"
         },
         {
           "color": "green",
-          "label": "10,000"
+          "label": "Donkeys"
         },
         {
           "color": "yellow",
-          "label": "50,000"
+          "label": "Camels"
         }
       ],
-      "correctColor": "green",
-      "correctLabel": "10,000",
+      "correctColor": "yellow",
+      "correctLabel": "Camels",
       "colorTrap": false
     },
     {
       "id": "R90",
-      "category": "CULTURE",
-      "prompt": "What is the term for the Puerto Rican diaspora community based mainly in the northeastern United States, especially New York?",
+      "category": "PUERTO RICO",
+      "prompt": "Which Puerto Rican sweet rice pudding is cooked with coconut milk, cinnamon, and raisins?",
       "options": [
         {
           "color": "red",
-          "label": "Nuyorican"
+          "label": "Arroz con dulce"
         },
         {
           "color": "blue",
-          "label": "Boricua"
+          "label": "Arroz con gandules"
         },
         {
           "color": "green",
-          "label": "Taino"
+          "label": "Habichuelas guisadas"
         },
         {
           "color": "yellow",
-          "label": "Jíbaro"
+          "label": "Tostones"
         }
       ],
       "correctColor": "red",
-      "correctLabel": "Nuyorican",
+      "correctLabel": "Arroz con dulce",
       "colorTrap": false
     },
     {
       "id": "R95",
       "category": "COLOR TRAP",
-      "prompt": "What color is the Genie in \"Aladdin\" most commonly depicted as?",
+      "prompt": "What color is Rudolph's famous glowing nose?",
       "options": [
         {
           "color": "red",
-          "label": "Blue"
-        },
-        {
-          "color": "blue",
-          "label": "Green"
-        },
-        {
-          "color": "green",
           "label": "Gold"
         },
         {
-          "color": "yellow",
+          "color": "blue",
+          "label": "Orange"
+        },
+        {
+          "color": "green",
           "label": "Red"
+        },
+        {
+          "color": "yellow",
+          "label": "White"
         }
       ],
-      "correctColor": "red",
-      "correctLabel": "Blue",
+      "correctColor": "green",
+      "correctLabel": "Red",
       "colorTrap": true
     }
   ]
@@ -2607,33 +2607,111 @@ export const TIEBREAKER_QUESTIONS: GameQuestion[] = [
   {
     "id": "TB1",
     "category": "Tiebreaker",
-    "prompt": "What is the national flower of the Philippines?",
+    "prompt": "How many gifts in total are given across all twelve verses of \"The Twelve Days of Christmas\"?",
     "options": [
       {
         "color": "red",
-        "label": "Rose"
+        "label": "78"
       },
       {
         "color": "blue",
-        "label": "Sampaguita"
+        "label": "144"
       },
       {
         "color": "green",
-        "label": "Orchid"
+        "label": "364"
       },
       {
         "color": "yellow",
-        "label": "Lotus"
+        "label": "400"
       }
     ],
-    "correctColor": "blue",
-    "correctLabel": "Sampaguita",
+    "correctColor": "green",
+    "correctLabel": "364",
     "colorTrap": false
   },
   {
     "id": "TB2",
     "category": "Tiebreaker",
-    "prompt": "What year did Walt Disney World open in Florida?",
+    "prompt": "How many nights does Hanukkah last?",
+    "options": [
+      {
+        "color": "red",
+        "label": "7"
+      },
+      {
+        "color": "blue",
+        "label": "8"
+      },
+      {
+        "color": "green",
+        "label": "9"
+      },
+      {
+        "color": "yellow",
+        "label": "10"
+      }
+    ],
+    "correctColor": "blue",
+    "correctLabel": "8",
+    "colorTrap": false
+  },
+  {
+    "id": "TB3",
+    "category": "Tiebreaker",
+    "prompt": "How many reindeer pull Santa's sleigh in the 1823 poem, not counting Rudolph?",
+    "options": [
+      {
+        "color": "red",
+        "label": "6"
+      },
+      {
+        "color": "blue",
+        "label": "9"
+      },
+      {
+        "color": "green",
+        "label": "12"
+      },
+      {
+        "color": "yellow",
+        "label": "8"
+      }
+    ],
+    "correctColor": "yellow",
+    "correctLabel": "8",
+    "colorTrap": false
+  },
+  {
+    "id": "TB4",
+    "category": "Tiebreaker",
+    "prompt": "In what year was the first commercial Christmas card produced in London?",
+    "options": [
+      {
+        "color": "red",
+        "label": "1743"
+      },
+      {
+        "color": "blue",
+        "label": "1843"
+      },
+      {
+        "color": "green",
+        "label": "1893"
+      },
+      {
+        "color": "yellow",
+        "label": "1943"
+      }
+    ],
+    "correctColor": "blue",
+    "correctLabel": "1843",
+    "colorTrap": false
+  },
+  {
+    "id": "TB5",
+    "category": "Tiebreaker",
+    "prompt": "In what year did \"A Charlie Brown Christmas\" first air on television?",
     "options": [
       {
         "color": "red",
@@ -2641,7 +2719,7 @@ export const TIEBREAKER_QUESTIONS: GameQuestion[] = [
       },
       {
         "color": "blue",
-        "label": "1971"
+        "label": "1955"
       },
       {
         "color": "green",
@@ -2649,89 +2727,11 @@ export const TIEBREAKER_QUESTIONS: GameQuestion[] = [
       },
       {
         "color": "yellow",
-        "label": "1980"
-      }
-    ],
-    "correctColor": "blue",
-    "correctLabel": "1971",
-    "colorTrap": false
-  },
-  {
-    "id": "TB3",
-    "category": "Tiebreaker",
-    "prompt": "How many degrees are in a circle?",
-    "options": [
-      {
-        "color": "red",
-        "label": "180"
-      },
-      {
-        "color": "blue",
-        "label": "270"
-      },
-      {
-        "color": "green",
-        "label": "360"
-      },
-      {
-        "color": "yellow",
-        "label": "90"
-      }
-    ],
-    "correctColor": "green",
-    "correctLabel": "360",
-    "colorTrap": false
-  },
-  {
-    "id": "TB4",
-    "category": "Tiebreaker",
-    "prompt": "What is the speed of light, approximately, in miles per second?",
-    "options": [
-      {
-        "color": "red",
-        "label": "186,000"
-      },
-      {
-        "color": "blue",
-        "label": "86,000"
-      },
-      {
-        "color": "green",
-        "label": "286,000"
-      },
-      {
-        "color": "yellow",
-        "label": "18,600"
+        "label": "1985"
       }
     ],
     "correctColor": "red",
-    "correctLabel": "186,000",
-    "colorTrap": false
-  },
-  {
-    "id": "TB5",
-    "category": "Tiebreaker",
-    "prompt": "How many squares are on a standard chessboard?",
-    "options": [
-      {
-        "color": "red",
-        "label": "32"
-      },
-      {
-        "color": "blue",
-        "label": "48"
-      },
-      {
-        "color": "green",
-        "label": "64"
-      },
-      {
-        "color": "yellow",
-        "label": "100"
-      }
-    ],
-    "correctColor": "green",
-    "correctLabel": "64",
+    "correctLabel": "1965",
     "colorTrap": false
   }
 ];

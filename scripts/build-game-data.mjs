@@ -1,6 +1,6 @@
 import fs from "node:fs";
 
-const sourcePath = new URL("../data/Color_Me_Lucky_Question_Bank_v3.md", import.meta.url).pathname;
+const sourcePath = new URL("../data/Color_Me_Lucky_Question_Bank_v4.md", import.meta.url).pathname;
 const outputPath = new URL("../shared/gameData.ts", import.meta.url).pathname;
 const source = fs.readFileSync(sourcePath, "utf8");
 
@@ -15,7 +15,7 @@ function nextNonEmpty(lines, start) {
   for (let index = start; index < lines.length; index += 1) {
     if (lines[index].trim()) return { value: lines[index].trim(), index };
   }
-  throw new Error("Unexpected end of the v3 question bank");
+  throw new Error("Unexpected end of the v4 question bank");
 }
 
 function parseOptions(line, id) {
@@ -154,8 +154,8 @@ const reservesByPlayer = Object.fromEntries(playerNames.map((name, index) => {
 }));
 
 const allQuestions = [demo, primary, reserve, tiebreakers].flat();
-assert(new Set(allQuestions.map((question) => question.id)).size === 103, "Question IDs must be unique across the v3 bank");
-assert(new Set(allQuestions.map((question) => question.prompt.trim().toLocaleLowerCase())).size === 103, "Question prompts must be unique across the v3 bank");
+assert(new Set(allQuestions.map((question) => question.id)).size === 103, "Question IDs must be unique across the v4 bank");
+assert(new Set(allQuestions.map((question) => question.prompt.trim().toLocaleLowerCase())).size === 103, "Question prompts must be unique across the v4 bank");
 
 function toQuestion(question) {
   const { playerIndex: _playerIndex, sourceNumber: _sourceNumber, ...record } = question;
@@ -163,7 +163,7 @@ function toQuestion(question) {
 }
 
 const output = `/**
- * Generated from the approved Color Me Lucky Question Bank v3.
+ * Generated from the approved Color Me Lucky Question Bank v4.
  * Inventory: 3 demo, 65 primary, 30 reserve (six per player), and 5 tiebreakers.
  * Do not edit by hand; run scripts/build-game-data.mjs after source-content changes.
  */
@@ -181,7 +181,7 @@ export type GameQuestion = {
   colorTrap: boolean;
 };
 
-export const QUESTION_BANK_VERSION = "v3";
+export const QUESTION_BANK_VERSION = "v4";
 export const QUESTION_BANK_COUNTS = { demo: 3, primary: 65, reserve: 30, tiebreaker: 5, total: 103 } as const;
 
 export const DEMO_QUESTIONS: GameQuestion[] = ${JSON.stringify(demo.map(toQuestion), null, 2)};
@@ -196,6 +196,6 @@ export const PRIZES: Record<number, number> = { 1: 50, 2: 35, 3: 30, 4: 20, 5: 1
 `;
 
 fs.writeFileSync(outputPath, output);
-const validationReport = `# Color Me Lucky — Question Bank v3 Validation\n\nThe approved v3 inventory contains **103 questions**: 3 demo questions, 65 primary questions, 30 reserves, and 5 tiebreakers. The 30 reserve questions are distributed as six per player: five standard reserve questions plus one Color Trap Special.\n\n## Answer-button normalization\n\nThe source document contains six Color Trap entries where the option row conflicts with the explicit \`Answer:\` line’s declared button color. The generator treats the explicit answer line as authoritative and swaps only the two affected option labels so the stated correct answer appears on the stated button. No prompt, answer label, or game rule was changed.\n\n| Question | Correct answer | Declared button | Source option on that button | Applied normalization |\n| --- | --- | --- | --- | --- |\n${answerMismatches.map((item) => `| ${item.sourceId} | ${item.statedAnswer} | ${item.statedButton} | ${item.buttonLabel} | Moved ${item.statedAnswer} to the ${item.statedButton} button |`).join("\n")}\n`;
-fs.writeFileSync(new URL("../question-bank-v3-validation.md", import.meta.url).pathname, validationReport);
-console.log(`Generated shared/gameData.ts with 103 approved v3 questions and normalized ${answerMismatches.length} declared Color Trap placements.`);
+const validationReport = `# Color Me Lucky — Question Bank v4 Validation\n\nThe approved v4 inventory contains **103 questions**: 3 demo questions, 65 primary questions, 30 reserves, and 5 tiebreakers. The 30 reserve questions are distributed as six per player: five standard reserve questions plus one Color Trap Special.\n\n## Answer-button normalization\n\nThe source document contains six Color Trap entries where the option row conflicts with the explicit \`Answer:\` line’s declared button color. The generator treats the explicit answer line as authoritative and swaps only the two affected option labels so the stated correct answer appears on the stated button. No prompt, answer label, or game rule was changed.\n\n| Question | Correct answer | Declared button | Source option on that button | Applied normalization |\n| --- | --- | --- | --- | --- |\n${answerMismatches.map((item) => `| ${item.sourceId} | ${item.statedAnswer} | ${item.statedButton} | ${item.buttonLabel} | Moved ${item.statedAnswer} to the ${item.statedButton} button |`).join("\n")}\n`;
+fs.writeFileSync(new URL("../question-bank-v4-validation.md", import.meta.url).pathname, validationReport);
+console.log(`Generated shared/gameData.ts with 103 approved v4 questions and normalized ${answerMismatches.length} declared Color Trap placements.`);
